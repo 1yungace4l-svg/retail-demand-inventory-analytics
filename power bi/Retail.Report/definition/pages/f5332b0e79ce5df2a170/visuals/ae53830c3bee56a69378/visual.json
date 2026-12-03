@@ -1,16 +1,17 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ae53830c3bee56a69378",
   "position": {
-    "x": 556,
-    "y": 367,
-    "z": 1200,
-    "height": 315,
-    "width": 856,
-    "tabOrder": 1200
+    "x": 528,
+    "y": 300,
+    "z": 300,
+    "width": 736,
+    "height": 300,
+    "tabOrder": 300
   },
   "visual": {
     "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
     "query": {
       "queryState": {
         "Values": {
@@ -27,8 +28,7 @@
                 }
               },
               "queryRef": "Historical.Campaign Display",
-              "nativeQueryRef": "Campaign Display",
-              "displayName": "Campaign"
+              "active": true
             },
             {
               "field": {
@@ -42,8 +42,7 @@
                 }
               },
               "queryRef": "Metrics.Demand Units",
-              "nativeQueryRef": "Demand Units",
-              "displayName": "Demand"
+              "active": true
             },
             {
               "field": {
@@ -57,8 +56,7 @@
                 }
               },
               "queryRef": "Metrics.Sales Units",
-              "nativeQueryRef": "Sales Units",
-              "displayName": "Units sold"
+              "active": true
             },
             {
               "field": {
@@ -72,8 +70,7 @@
                 }
               },
               "queryRef": "Metrics.Lost Units",
-              "nativeQueryRef": "Lost Units",
-              "displayName": "Lost units"
+              "active": true
             },
             {
               "field": {
@@ -87,8 +84,7 @@
                 }
               },
               "queryRef": "Metrics.Lost Demand Share",
-              "nativeQueryRef": "Lost Demand Share",
-              "displayName": "Demand lost %"
+              "active": true
             },
             {
               "field": {
@@ -102,8 +98,7 @@
                 }
               },
               "queryRef": "Metrics.Stockout Rate",
-              "nativeQueryRef": "Stockout Rate",
-              "displayName": "Stockout rate"
+              "active": true
             }
           ]
         }
@@ -126,63 +121,21 @@
         ]
       }
     },
-    "objects": {
-      "grid": [
+    "visualContainerObjects": {
+      "title": [
         {
           "properties": {
-            "gridHorizontal": {
+            "show": {
               "expr": {
                 "Literal": {
                   "Value": "true"
                 }
               }
             },
-            "gridHorizontalColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#DCE4EC'"
-                    }
-                  }
-                }
-              }
-            },
-            "gridVertical": {
+            "text": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "rowPadding": {
-              "expr": {
-                "Literal": {
-                  "Value": "7L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "columnHeaders": [
-        {
-          "properties": {
-            "autoSizeColumnWidth": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#E7EEF5'"
-                    }
-                  }
+                  "Value": "'Campaign detail'"
                 }
               }
             },
@@ -191,78 +144,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#20354B'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Segoe UI Semibold'"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10.0D"
-                }
-              }
-            },
-            "wordWrap": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "values": [
-        {
-          "properties": {
-            "backColorPrimary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#FFFFFF'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F2F5F8'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColorPrimary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#20354B'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#20354B'"
+                      "Value": "'#52677B'"
                     }
                   }
                 }
@@ -271,7 +153,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10.0D"
+                  "Value": "13D"
                 }
               }
             },
@@ -281,143 +163,10 @@
                   "Value": "'Segoe UI'"
                 }
               }
-            },
-            "wordWrap": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
             }
-          }
-        },
-        {
-          "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#A64B16'"
-                    }
-                  }
-                }
-              }
-            },
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Lost Units"
           }
         }
       ],
-      "columnWidth": [
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "226.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Historical.Campaign Display"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "108.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Demand Units"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "108.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Sales Units"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "109.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Lost Units"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "124.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Lost Demand Share"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "120.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Stockout Rate"
-          }
-        }
-      ],
-      "total": [
-        {
-          "properties": {
-            "totals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ]
-    },
-    "visualContainerObjects": {
       "background": [
         {
           "properties": {
@@ -442,7 +191,7 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "0.0D"
+                  "Value": "0D"
                 }
               }
             }
@@ -464,116 +213,15 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#DCE4EC'"
+                      "Value": "'#D8E2EC'"
                     }
                   }
-                }
-              }
-            },
-            "radius": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "padding": [
-        {
-          "properties": {
-            "top": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            },
-            "left": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            },
-            "right": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            },
-            "bottom": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "title": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Campaign detail'"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#20354B'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "14.0D"
-                }
-              }
-            },
-            "fontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Segoe UI Semibold'"
-                }
-              }
-            },
-            "alignment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'left'"
-                }
-              }
-            },
-            "titleWrap": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
                 }
               }
             }
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }

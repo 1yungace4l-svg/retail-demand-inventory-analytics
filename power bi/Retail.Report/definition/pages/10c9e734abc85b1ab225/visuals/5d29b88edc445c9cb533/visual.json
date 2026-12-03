@@ -1,16 +1,17 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "5d29b88edc445c9cb533",
   "position": {
-    "x": 28,
-    "y": 367,
-    "z": 1300,
-    "height": 310,
-    "width": 835,
-    "tabOrder": 1300
+    "x": 16,
+    "y": 300,
+    "z": 780,
+    "width": 790,
+    "height": 300,
+    "tabOrder": 780
   },
   "visual": {
     "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
     "query": {
       "queryState": {
         "Values": {
@@ -27,8 +28,7 @@
                 }
               },
               "queryRef": "Store.Store ID",
-              "nativeQueryRef": "Store ID",
-              "displayName": "Store"
+              "active": true
             },
             {
               "field": {
@@ -42,8 +42,7 @@
                 }
               },
               "queryRef": "Product.Product ID",
-              "nativeQueryRef": "Product ID",
-              "displayName": "Product"
+              "active": true
             },
             {
               "field": {
@@ -57,8 +56,7 @@
                 }
               },
               "queryRef": "Metrics.Closing On Hand",
-              "nativeQueryRef": "Closing On Hand",
-              "displayName": "Closing units"
+              "active": true
             },
             {
               "field": {
@@ -72,8 +70,7 @@
                 }
               },
               "queryRef": "Metrics.Days of Supply Proxy",
-              "nativeQueryRef": "Days of Supply Proxy",
-              "displayName": "Days of supply"
+              "active": true
             },
             {
               "field": {
@@ -87,8 +84,7 @@
                 }
               },
               "queryRef": "Metrics.Safety Stock",
-              "nativeQueryRef": "Safety Stock",
-              "displayName": "Safety stock"
+              "active": true
             },
             {
               "field": {
@@ -102,8 +98,7 @@
                 }
               },
               "queryRef": "Metrics.Indicative Order Gap",
-              "nativeQueryRef": "Indicative Order Gap",
-              "displayName": "Gap units"
+              "active": true
             },
             {
               "field": {
@@ -117,8 +112,7 @@
                 }
               },
               "queryRef": "Metrics.Lead Time Risk Series",
-              "nativeQueryRef": "Lead Time Risk Series",
-              "displayName": "Lead-time risk"
+              "active": true
             }
           ]
         }
@@ -141,63 +135,21 @@
         ]
       }
     },
-    "objects": {
-      "grid": [
+    "visualContainerObjects": {
+      "title": [
         {
           "properties": {
-            "gridHorizontal": {
+            "show": {
               "expr": {
                 "Literal": {
                   "Value": "true"
                 }
               }
             },
-            "gridHorizontalColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#DCE4EC'"
-                    }
-                  }
-                }
-              }
-            },
-            "gridVertical": {
+            "text": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "rowPadding": {
-              "expr": {
-                "Literal": {
-                  "Value": "7L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "columnHeaders": [
-        {
-          "properties": {
-            "autoSizeColumnWidth": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#E7EEF5'"
-                    }
-                  }
+                  "Value": "'Store–product priorities'"
                 }
               }
             },
@@ -206,78 +158,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#20354B'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Segoe UI Semibold'"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10.0D"
-                }
-              }
-            },
-            "wordWrap": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "values": [
-        {
-          "properties": {
-            "backColorPrimary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#FFFFFF'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F2F5F8'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColorPrimary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#20354B'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#20354B'"
+                      "Value": "'#52677B'"
                     }
                   }
                 }
@@ -286,7 +167,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10.0D"
+                  "Value": "13D"
                 }
               }
             },
@@ -296,157 +177,10 @@
                   "Value": "'Segoe UI'"
                 }
               }
-            },
-            "wordWrap": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
             }
-          }
-        },
-        {
-          "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#A64B16'"
-                    }
-                  }
-                }
-              }
-            },
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Indicative Order Gap"
           }
         }
       ],
-      "columnWidth": [
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "80.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Store.Store ID"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "100.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Product.Product ID"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "113.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Closing On Hand"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "125.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Days of Supply Proxy"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "119.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Safety Stock"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "105.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Indicative Order Gap"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "142.0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Metrics.Lead Time Risk Series"
-          }
-        }
-      ],
-      "total": [
-        {
-          "properties": {
-            "totals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ]
-    },
-    "visualContainerObjects": {
       "background": [
         {
           "properties": {
@@ -471,7 +205,7 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "0.0D"
+                  "Value": "0D"
                 }
               }
             }
@@ -493,116 +227,15 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#DCE4EC'"
+                      "Value": "'#D8E2EC'"
                     }
                   }
-                }
-              }
-            },
-            "radius": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "padding": [
-        {
-          "properties": {
-            "top": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            },
-            "left": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            },
-            "right": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            },
-            "bottom": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "title": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Store–product priorities'"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#20354B'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "14.0D"
-                }
-              }
-            },
-            "fontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Segoe UI Semibold'"
-                }
-              }
-            },
-            "alignment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'left'"
-                }
-              }
-            },
-            "titleWrap": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
                 }
               }
             }
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }

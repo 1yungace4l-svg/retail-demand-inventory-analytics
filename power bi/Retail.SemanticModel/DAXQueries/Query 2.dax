@@ -1,0 +1,11 @@
+EVALUATE
+CALCULATETABLE (
+    ROW (
+        "Feb ending stock", [Ending Stock],
+        "As of", [Ending Stock Date]
+    ),
+    TREATAS (
+        { "2024-02" },
+        'Date'[Year Month]
+    )
+)

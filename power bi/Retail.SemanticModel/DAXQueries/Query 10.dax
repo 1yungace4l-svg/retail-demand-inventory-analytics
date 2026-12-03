@@ -1,0 +1,43 @@
+EVALUATE
+VAR NativeWAPE = [WAPE]
+
+VAR RecalculatedWAPE =
+    DIVIDE (
+        [Absolute Error Units],
+        [Backtest Actual]
+    )
+
+VAR IncorrectWAPE =
+    AVERAGEX (
+        VALUES ( 'Product'[Category] ),
+        [WAPE]
+    )
+
+RETURN
+    ROW (
+        "Native WAPE",
+            FORMAT ( NativeWAPE, "0.000000000%" ),
+
+        "Recalculated WAPE",
+            FORMAT ( RecalculatedWAPE, "0.000000000%" ),
+
+        "Unweighted WAPE",
+            FORMAT ( IncorrectWAPE, "0.000000000%" ),
+
+        "Absolute difference",
+            FORMAT (
+                ABS ( NativeWAPE - RecalculatedWAPE ),
+                "0.000000000"
+            ),
+
+        "Acceptance",
+            IF (
+                NOT ISBLANK ( NativeWAPE )
+                    && NOT ISBLANK ( RecalculatedWAPE )
+                    && ABS (
+                        NativeWAPE - RecalculatedWAPE
+                    ) < 0.000000001,
+                "PASS",
+                "FAIL"
+            )
+    )

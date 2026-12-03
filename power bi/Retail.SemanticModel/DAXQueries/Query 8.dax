@@ -1,0 +1,17 @@
+EVALUATE
+ROW (
+    "Actual", [Backtest Actual],
+    "Absolute error", [Absolute Error Units],
+    "Native WAPE", [WAPE],
+    "Recalculated WAPE",
+        DIVIDE (
+            [Absolute Error Units],
+            [Backtest Actual]
+        ),
+    "Unweighted category WAPE",
+        AVERAGEX (
+            VALUES ( 'Product'[Category] ),
+            [WAPE]
+        ),
+    "Coverage", [Empirical Interval Coverage]
+)

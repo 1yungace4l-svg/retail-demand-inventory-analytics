@@ -3,8 +3,8 @@
   "name": "10c9e734abc85b1ab225",
   "displayName": "Inventory",
   "displayOption": "FitToPage",
-  "width": 1440,
-  "height": 810,
+  "height": 800,
+  "width": 1280,
   "objects": {
     "background": [
       {
@@ -14,7 +14,7 @@
               "color": {
                 "expr": {
                   "Literal": {
-                    "Value": "'#F2F5F8'"
+                    "Value": "'#EFF3F7'"
                   }
                 }
               }
@@ -23,31 +23,7 @@
           "transparency": {
             "expr": {
               "Literal": {
-                "Value": "0.0D"
-              }
-            }
-          }
-        }
-      }
-    ],
-    "outspace": [
-      {
-        "properties": {
-          "color": {
-            "solid": {
-              "color": {
-                "expr": {
-                  "Literal": {
-                    "Value": "'#F2F5F8'"
-                  }
-                }
-              }
-            }
-          },
-          "transparency": {
-            "expr": {
-              "Literal": {
-                "Value": "0.0D"
+                "Value": "0D"
               }
             }
           }

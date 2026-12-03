@@ -1,0 +1,12 @@
+EVALUATE
+CALCULATETABLE (
+    ROW (
+        "Scenario", [Scenario Label],
+        "Forecast rows", [Forecast Rows],
+        "Demand", [Forecast Demand]
+    ),
+    TREATAS (
+        { "baseline", "stress" },
+        'Scenario'[Scenario]
+    )
+)	

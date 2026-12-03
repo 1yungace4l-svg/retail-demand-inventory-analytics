@@ -1,0 +1,9 @@
+EVALUATE
+SUMMARIZECOLUMNS (
+    'Scenario'[Scenario],
+    "Rows", [Forecast Rows],
+    "Demand", [Forecast Demand],
+    "Interval rows", [Forecast Interval Rows],
+    "Inventory gap", [Indicative Order Gap],
+    "Protection", [Empirical Protection]
+)

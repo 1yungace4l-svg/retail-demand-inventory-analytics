@@ -1,0 +1,14 @@
+{
+  "name": "Retail Analytics | Navy and Teal",
+  "dataColors": [
+    "#087F7A",
+    "#142C45",
+    "#A94C16",
+    "#607C97",
+    "#786899",
+    "#A58B4D"
+  ],
+  "background": "#EFF3F7",
+  "foreground": "#243B53",
+  "tableAccent": "#087F7A"
+}

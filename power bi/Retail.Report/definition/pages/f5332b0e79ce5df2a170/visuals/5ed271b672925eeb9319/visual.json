@@ -2,15 +2,16 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "5ed271b672925eeb9319",
   "position": {
-    "x": 320,
-    "y": 698,
-    "z": 1400,
-    "width": 1092,
-    "height": 80,
-    "tabOrder": 1400
+    "x": 16,
+    "y": 612,
+    "z": 310,
+    "width": 1248,
+    "height": 172,
+    "tabOrder": 310
   },
   "visual": {
     "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
     "objects": {
       "general": [
         {
@@ -19,23 +20,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Campaign interpretation",
-                    "textStyle": {
-                      "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "11pt",
-                      "color": "#20354B"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Understocked campaign losses are part of total lost demand. The comparison describes stock availability and does not estimate causal uplift.",
+                    "value": "Campaign interpretation\nUnderstocked means demand was not fully served, not that the promotion failed to create demand.\n\nModel: historical actuals  |  Scenario: historical  |  Forecast origin: N/A  |  Horizon: observed events\nUncertainty: descriptive comparison  |  Inventory: lost demand is not a purchase-order quantity.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10pt",
-                      "color": "#52657C"
+                      "fontSize": "12pt",
+                      "fontWeight": "normal",
+                      "color": "#243B53"
                     }
                   }
                 ]
@@ -70,7 +60,7 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "0.0D"
+                  "Value": "0D"
                 }
               }
             }
@@ -92,63 +82,9 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#DCE4EC'"
+                      "Value": "'#D8E2EC'"
                     }
                   }
-                }
-              }
-            },
-            "radius": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "padding": [
-        {
-          "properties": {
-            "top": {
-              "expr": {
-                "Literal": {
-                  "Value": "10L"
-                }
-              }
-            },
-            "left": {
-              "expr": {
-                "Literal": {
-                  "Value": "10L"
-                }
-              }
-            },
-            "right": {
-              "expr": {
-                "Literal": {
-                  "Value": "10L"
-                }
-              }
-            },
-            "bottom": {
-              "expr": {
-                "Literal": {
-                  "Value": "10L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "visualHeader": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
                 }
               }
             }

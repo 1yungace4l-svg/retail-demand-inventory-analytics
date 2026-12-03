@@ -1,0 +1,13 @@
+EVALUATE
+SUMMARIZECOLUMNS (
+    'Backtest'[model],
+    "n", [Backtest Rows],
+    "Actual", [Backtest Actual],
+    "Abs error", [Absolute Error Units],
+    "WAPE", [WAPE],
+    "MAE", [MAE],
+    "RMSE", [RMSE],
+    "Bias", [Bias],
+    "R2", [R Squared]
+)
+ORDER BY [WAPE]

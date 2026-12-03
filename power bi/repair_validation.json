@@ -1,0 +1,20 @@
+{
+  "status": "PASS: offline bindings, source checksums and numeric reconciliation; native Desktop rendering/refresh/DAX pending",
+  "visuals": 80,
+  "classic_cards": 31,
+  "measures": 65,
+  "relationships": 15,
+  "expected": {
+    "historical_rows": 82100,
+    "demand": 2754670,
+    "sales": 2717325,
+    "lost": 37345,
+    "ending_stock": 24656,
+    "baseline_forecast": 181991.92260493134,
+    "stress_forecast": 235465.6600468735,
+    "wape": 0.18689642916324764,
+    "first_origin_wape": 0.22349064856592413,
+    "order_gap": 13534,
+    "protection": 0.86
+  }
+}

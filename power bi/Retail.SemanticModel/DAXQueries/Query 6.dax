@@ -1,0 +1,17 @@
+EVALUATE
+CALCULATETABLE (
+    ROW (
+        "Stress event rows", [Forecast Rows],
+        "Interval rows", [Forecast Interval Rows],
+        "Order gap", [Indicative Order Gap]
+    ),
+    TREATAS (
+        { "stress" },
+        'Scenario'[Scenario]
+    ),
+    DATESBETWEEN (
+        'Date'[Date],
+        DATE ( 2024, 5, 1 ),
+        DATE ( 2024, 5, 7 )
+    )
+)

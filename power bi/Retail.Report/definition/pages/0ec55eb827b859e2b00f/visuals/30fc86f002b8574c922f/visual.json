@@ -2,15 +2,16 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "30fc86f002b8574c922f",
   "position": {
-    "x": 1096,
-    "y": 696,
-    "z": 1800,
-    "width": 316,
-    "height": 82,
-    "tabOrder": 1800
+    "x": 16,
+    "y": 712,
+    "z": 650,
+    "width": 1248,
+    "height": 72,
+    "tabOrder": 650
   },
   "visual": {
     "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
     "objects": {
       "general": [
         {
@@ -19,23 +20,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Coverage scope",
-                    "textStyle": {
-                      "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "11pt",
-                      "color": "#20354B"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Ordinary Poisson rows only. Recorded event flags were treated as known.",
+                    "value": "Scenario: held-out evaluation, not future baseline/stress.  |  Uncertainty: ordinary Poisson rows only; nominal 90%.\nInventory: demand forecast accuracy, not fill rate. Clearing model = Poisson for KPIs; ranking shows each model.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10pt",
-                      "color": "#52657C"
+                      "fontSize": "11pt",
+                      "fontWeight": "normal",
+                      "color": "#52677B"
                     }
                   }
                 ]
@@ -70,7 +60,7 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "0.0D"
+                  "Value": "0D"
                 }
               }
             }
@@ -92,63 +82,9 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#DCE4EC'"
+                      "Value": "'#D8E2EC'"
                     }
                   }
-                }
-              }
-            },
-            "radius": {
-              "expr": {
-                "Literal": {
-                  "Value": "12L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "padding": [
-        {
-          "properties": {
-            "top": {
-              "expr": {
-                "Literal": {
-                  "Value": "10L"
-                }
-              }
-            },
-            "left": {
-              "expr": {
-                "Literal": {
-                  "Value": "10L"
-                }
-              }
-            },
-            "right": {
-              "expr": {
-                "Literal": {
-                  "Value": "10L"
-                }
-              }
-            },
-            "bottom": {
-              "expr": {
-                "Literal": {
-                  "Value": "10L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "visualHeader": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
                 }
               }
             }

@@ -1,0 +1,10 @@
+EVALUATE
+ROW (
+    "Closing stock", [Closing On Hand],
+    "Gap", [Indicative Order Gap],
+    "Below target", [Below Target Series],
+    "Lead risk", [Lead Time Risk Series],
+    "Tests", [Protection Tests],
+    "Protection", [Empirical Protection],
+    "Target", [Protection Target]
+)

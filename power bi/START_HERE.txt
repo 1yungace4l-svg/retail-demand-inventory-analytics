@@ -1,0 +1,12 @@
+RETAIL POWER BI — REPAIRED SOURCE PROJECT
+
+1. Save your existing Power BI report and close Power BI Desktop. Do not overwrite it.
+2. Extract this entire ZIP into C:\RetailBI_Fixed (Retail.pbip must be directly inside this folder).
+3. If using another folder, right-click Set_Data_Folder.ps1 and Run with PowerShell if permitted, or set DataFolder in Power Query > Manage Parameters. Use the actual data folder path.
+4. Open Retail.pbip from the NEW folder. Click Home > Refresh; wait for all tables to load. If prompted, approve local file access. If any refresh error remains, copy its full message and stop before saving as PBIX.
+5. On Overview clear all slicers. Check Demand 2,754,670; Sales 2,717,325; Lost 37,345; Ending stock 24,656.
+6. On Demand outlook choose baseline, then stress (one at a time). Expect 181,992 and 235,466 units. Band row counts 6,000 and 5,300. Inventory must be blank on stress (select stress on Inventory separately; scenario controls remain page-local).
+7. On Forecast accuracy clear origin and model slicers. WAPE 18.69% for Poisson; with origin 2023-09-30 selected WAPE 22.35%. The latter is not a calculation defect. On Inventory choose baseline and clear other filters: gap 13,534; protection 86%, below 95% target.
+8. Execute native_acceptance.dax blocks separately in DAX Query View and compare with validation_reference.json. Only then save as PBIX.
+
+Offline checks passed; native refresh, DAX and visual rendering have not yet been tested. If a card remains blank, check its measure using a temporary table or DAX Query View; if the measure returns a value, the issue is visual formatting rather than the model.
