@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "data, leakage mutation tests and deliverable invariants; NOT service-level certification",
+  "checks": [
+    {
+      "model": "Poisson scenario",
+      "post_origin_actual_mutation": "PASS"
+    },
+    {
+      "model": "LightGBM scenario+lags",
+      "post_origin_actual_mutation": "PASS"
+    }
+  ],
+  "forecast_rows": 6000,
+  "series": 100,
+  "product_rows": 20,
+  "ordinary_interval_coverage": 0.8809638554216868,
+  "inventory_protection_coverage": 0.86,
+  "inventory_target": 0.95,
+  "inventory_target_met": false,
+  "baseline_sha256": "02e158c058726795c37a16c938ced152321e5126fa51e49fa61bf556451d55f7",
+  "raw_sha256": "f51a78fb9945b7d348ce0fd633cc5e504ac6ba5778cf314c3d5c24a6b87cb4e3"
+}

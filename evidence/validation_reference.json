@@ -1,0 +1,171 @@
+{
+  "status": "PASS: independent data and static definition checks; native Desktop validation pending",
+  "source_hashes": {
+    "raw": "f51a78fb9945b7d348ce0fd633cc5e504ac6ba5778cf314c3d5c24a6b87cb4e3",
+    "forecasts": "efbc35af7df8ec90148636fd3a0c372e9688902e7f581070d272f903699b7f06",
+    "forecast_campaign_stress": "5d3e2c9a74507820bd17567f6cfc94f60d517c3ff14cb982b65bf397ca889119",
+    "decision_support_store_product": "175a4b005b61ac396df535bc89adb6296f0df4f66599f3ab3c774a2dcffd085d",
+    "backtest_predictions": "766f1583ae2785eb1382832d72933a3561d070b41abeb41df51d65eb5b6df572",
+    "selected_test_intervals": "fcd26ec0f0a988649b72237f8cba541a213506eee4768e4773bfc8d3545b6efb",
+    "inventory_protection_predictions": "cff5476559e266201010e9b82a6b73988f8c3315cb3e264247c2b0077e36665e"
+  },
+  "tables": {
+    "Date": {
+      "rows": 881,
+      "columns": 8,
+      "sha256": "e11f76c1df0800774f7bb85a4d154a334dd5795516f10da1936f6fb99847c176"
+    },
+    "Store": {
+      "rows": 5,
+      "columns": 2,
+      "sha256": "398536c0e06f5de6500e182a79732d08efe1e219d631424aa1a615566bcaa32e"
+    },
+    "Product": {
+      "rows": 20,
+      "columns": 2,
+      "sha256": "38dd925eaa276b89c92c43523dd2c75d178519236986012e6b83b276fa5d5b4b"
+    },
+    "Scenario": {
+      "rows": 2,
+      "columns": 1,
+      "sha256": "e91a5a4dd001cf8e2a1c59562b36224e32564dd9e6166966570691a9f402a93d"
+    },
+    "Historical": {
+      "rows": 82100,
+      "columns": 20,
+      "sha256": "ac980cc2ff0af3fc9e8b6616634e2db2ef4c5bb2e8ad80cc306f58a29f333a50"
+    },
+    "Forecast": {
+      "rows": 12000,
+      "columns": 14,
+      "sha256": "243780fbeede64a13afbb8df5ca40e1a8e41e49897445ae7ca2c080980d8f3ae"
+    },
+    "Backtest": {
+      "rows": 126000,
+      "columns": 21,
+      "sha256": "d94cffde6087f616d66b691a1c698eeb194d8d79231ceb2be23a9493a01f4e43"
+    },
+    "Decision": {
+      "rows": 100,
+      "columns": 31,
+      "sha256": "69284c8f3f184942a5a1f08faa84009b70c79dd1fe9c1cbebf1fb6a2dcb08154"
+    },
+    "Protection": {
+      "rows": 2000,
+      "columns": 12,
+      "sha256": "09ed83625895f47cbb988089d2dbe0a22ca59ad3bc0c0a0661a88d3842572fbb"
+    }
+  },
+  "relationships": 15,
+  "pages": 5,
+  "visuals": 81,
+  "measures": 65,
+  "expected": {
+    "history": {
+      "rows": 82100,
+      "demand": 2754670,
+      "sales": 2717325,
+      "lost": 37345,
+      "stockouts": 525,
+      "ending_stock": 24656,
+      "all_dates_stock_sum_NOT_KPI": 20918822
+    },
+    "ending_stock_feb_2024": 26673,
+    "scenarios": {
+      "baseline": {
+        "rows": 6000,
+        "demand": 181991.92260493137,
+        "interval_rows": 6000
+      },
+      "stress": {
+        "rows": 6000,
+        "demand": 235465.66004687356,
+        "interval_rows": 5300
+      }
+    },
+    "models": {
+      "LightGBM calendar+lags": {
+        "rows": 18000,
+        "actual": 674687.0,
+        "abs_error": 205380.89871446948,
+        "wape": 0.3044091537475444,
+        "mae": 11.410049928581637,
+        "rmse": 25.7957935476921,
+        "bias": -0.16662491739130916
+      },
+      "LightGBM scenario+lags": {
+        "rows": 18000,
+        "actual": 674687.0,
+        "abs_error": 140364.9297471447,
+        "wape": 0.20804451508202276,
+        "mae": 7.79805165261915,
+        "rmse": 14.40345829905229,
+        "bias": -0.06978630163195333
+      },
+      "Naive": {
+        "rows": 18000,
+        "actual": 674687.0,
+        "abs_error": 676741.0,
+        "wape": 1.003044374650764,
+        "mae": 37.59672222222222,
+        "rmse": 53.48361275506109,
+        "bias": 0.6364921808186611
+      },
+      "Poisson scenario": {
+        "rows": 18000,
+        "actual": 674687.0,
+        "abs_error": 126096.59110286408,
+        "wape": 0.18689642916324767,
+        "mae": 7.005366172381338,
+        "rmse": 12.336553095095159,
+        "bias": -0.07417224677575707
+      },
+      "Seasonal naive": {
+        "rows": 18000,
+        "actual": 674687.0,
+        "abs_error": 671287.0,
+        "wape": 0.9949606261866614,
+        "mae": 37.29372222222222,
+        "rmse": 58.293416342575846,
+        "bias": 0.523221879182495
+      },
+      "Trailing 30D mean": {
+        "rows": 18000,
+        "actual": 674687.0,
+        "abs_error": 289401.8666666667,
+        "wape": 0.42894240835626996,
+        "mae": 16.077881481481484,
+        "rmse": 28.301606026932532,
+        "bias": -0.012825206354946835
+      },
+      "Weekday mean 8W": {
+        "rows": 18000,
+        "actual": 674687.0,
+        "abs_error": 295987.5,
+        "wape": 0.4387034284045787,
+        "mae": 16.44375,
+        "rmse": 28.90877398890632,
+        "bias": -0.006815011998156182
+      }
+    },
+    "wape_weighting_test": {
+      "weighted": 0.18689642916324764,
+      "unweighted_category_mean_INVALID": 0.18739133522355444
+    },
+    "interval_coverage": 0.8809638554216868,
+    "decision": {
+      "rows": 100,
+      "stock": 24656,
+      "order_gap": 13534,
+      "below_target": 98,
+      "lead_risk": 9,
+      "protection": 0.86
+    },
+    "protection_by_category": {
+      "Apparel": 0.78,
+      "Electronics": 0.886,
+      "Groceries": 0.806,
+      "Home": 0.968
+    }
+  }
+}

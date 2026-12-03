@@ -1,0 +1,272 @@
+{
+  "status": "PASS",
+  "scope": "Native MySQL CSV export comparison against stored and freshly rebuilt Pandas reference",
+  "export_zip_sha256": "02e158c058726795c37a16c938ced152321e5126fa51e49fa61bf556451d55f7",
+  "raw_csv_sha256": "f51a78fb9945b7d348ce0fd633cc5e504ac6ba5778cf314c3d5c24a6b87cb4e3",
+  "rows": 82100,
+  "columns": 34,
+  "cells_compared": 2791400,
+  "date_start": "2022-01-01",
+  "date_end": "2024-03-31",
+  "unique_dates": 821,
+  "series": 100,
+  "duplicate_keys": 0,
+  "demand": 2754670,
+  "sales": 2717325,
+  "missing_records": 0,
+  "date_gap_flags": 0,
+  "model_ready_rows": 79100,
+  "warmup_rows": 3000,
+  "stored_reference_comparison": "PASS",
+  "fresh_reference_comparison": "PASS",
+  "numeric_tolerance": {
+    "rtol": 1e-09,
+    "atol": 1e-07
+  },
+  "mismatches": 0,
+  "column_checks": [
+    {
+      "column": "Date",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": null,
+      "status": "PASS"
+    },
+    {
+      "column": "Store ID",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": null,
+      "status": "PASS"
+    },
+    {
+      "column": "Product ID",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": null,
+      "status": "PASS"
+    },
+    {
+      "column": "Category",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": null,
+      "status": "PASS"
+    },
+    {
+      "column": "Region",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": null,
+      "status": "PASS"
+    },
+    {
+      "column": "Seasonality",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": null,
+      "status": "PASS"
+    },
+    {
+      "column": "DayOfWeek",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "Month",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "IsWeekend",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "Demand",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "Units Sold",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "Missing_Record",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "Previous_Observed_Date",
+      "mismatches": 0,
+      "null_count": 100,
+      "max_absolute_difference": null,
+      "status": "PASS"
+    },
+    {
+      "column": "Date_Gap_Flag",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "history_count_7",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "history_count_14",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "history_count_30",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "History_Ready_30D",
+      "mismatches": 0,
+      "null_count": 0,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "demand_lag_1",
+      "mismatches": 0,
+      "null_count": 100,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "demand_lag_7",
+      "mismatches": 0,
+      "null_count": 700,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "demand_lag_14",
+      "mismatches": 0,
+      "null_count": 1400,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "demand_lag_30",
+      "mismatches": 0,
+      "null_count": 3000,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "sales_lag_1",
+      "mismatches": 0,
+      "null_count": 100,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "sales_lag_7",
+      "mismatches": 0,
+      "null_count": 700,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "sales_lag_14",
+      "mismatches": 0,
+      "null_count": 1400,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "sales_lag_30",
+      "mismatches": 0,
+      "null_count": 3000,
+      "max_absolute_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "column": "demand_roll_mean_7",
+      "mismatches": 0,
+      "null_count": 700,
+      "max_absolute_difference": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "column": "demand_roll_mean_14",
+      "mismatches": 0,
+      "null_count": 1400,
+      "max_absolute_difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "column": "demand_roll_mean_30",
+      "mismatches": 0,
+      "null_count": 3000,
+      "max_absolute_difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "column": "sales_roll_mean_7",
+      "mismatches": 0,
+      "null_count": 700,
+      "max_absolute_difference": 2.842170943040401e-14,
+      "status": "PASS"
+    },
+    {
+      "column": "sales_roll_mean_14",
+      "mismatches": 0,
+      "null_count": 1400,
+      "max_absolute_difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "column": "sales_roll_mean_30",
+      "mismatches": 0,
+      "null_count": 3000,
+      "max_absolute_difference": 1.4210854715202004e-14,
+      "status": "PASS"
+    },
+    {
+      "column": "demand_roll_std_7",
+      "mismatches": 0,
+      "null_count": 700,
+      "max_absolute_difference": 2.7036151095671812e-12,
+      "status": "PASS"
+    },
+    {
+      "column": "sales_roll_std_7",
+      "mismatches": 0,
+      "null_count": 700,
+      "max_absolute_difference": 2.4591439995447217e-12,
+      "status": "PASS"
+    }
+  ],
+  "raw_reference_checks": "PASS",
+  "native_quality_checks": "12 zero violations per prior user screenshot",
+  "native_reconciliation": "PASS per prior user screenshot",
+  "stored_procedure_call": "Not directly evidenced by current upload or prior screenshots",
+  "native_kpi_scope_and_performance_tests": "Not verified in this export comparison"
+}

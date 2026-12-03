@@ -1,0 +1,14 @@
+{
+  "name": "CY25SU12",
+  "dataColors": [
+    "#247D85",
+    "#547CA0",
+    "#D67A4A",
+    "#A5AAB4",
+    "#785C98",
+    "#B3A25F"
+  ],
+  "background": "#F5F7FA",
+  "foreground": "#172B40",
+  "tableAccent": "#247D85"
+}

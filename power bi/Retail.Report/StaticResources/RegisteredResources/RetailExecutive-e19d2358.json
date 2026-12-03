@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.150.json",
+  "name": "RetailExecutive-e19d2358.json",
+  "dataColors": [
+    "#087C75",
+    "#607890",
+    "#A64B16",
+    "#6A6294",
+    "#3390A6",
+    "#B59539"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#20354B",
+  "tableAccent": "#087C75",
+  "good": "#087C75",
+  "neutral": "#607890",
+  "bad": "#A64B16",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#20354B"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#52657C"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#20354B"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 33,
+      "color": "#152C45"
+    }
+  }
+}

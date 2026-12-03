@@ -1,0 +1,47 @@
+{
+  "winner": "Poisson scenario",
+  "selection_metric": "validation fixed-origin WAPE; scenario flags assumed known",
+  "train_end": "2022-12-31",
+  "validation_end": "2023-04-30",
+  "calibration_end": "2023-09-30",
+  "test_end": "2024-03-31",
+  "test_fit_end": "2023-04-30",
+  "test_origins": [
+    "2023-09-30",
+    "2023-11-29",
+    "2024-01-28"
+  ],
+  "calibration_origins": [
+    "2023-04-30",
+    "2023-05-14",
+    "2023-05-28",
+    "2023-06-11",
+    "2023-06-25",
+    "2023-07-09",
+    "2023-07-23"
+  ],
+  "fixed_test_days": 180,
+  "one_step_test_days": 183,
+  "forecast_start": "2024-04-01",
+  "forecast_end": "2024-05-30",
+  "baseline_sha256": "02e158c058726795c37a16c938ced152321e5126fa51e49fa61bf556451d55f7",
+  "raw_sha256": "f51a78fb9945b7d348ce0fd633cc5e504ac6ba5778cf314c3d5c24a6b87cb4e3",
+  "seed": 42,
+  "interval_nominal": 0.9,
+  "interval_method": "ordinary category/horizon-band signed residual quantiles; overlapping origins; final refit not recalibrated",
+  "inventory_assumptions": {
+    "lead_days": 5,
+    "review_days": 7,
+    "protection_days": 12,
+    "target_cycle_service_proxy": 0.95,
+    "inbound": 0,
+    "backorders": 0
+  },
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "lightgbm": "4.6.0"
+  }
+}

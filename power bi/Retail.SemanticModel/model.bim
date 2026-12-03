@@ -1,0 +1,2325 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"DataFolder\", \"Date\", \"Store\", \"Product\", \"Scenario\", \"Historical\", \"Forecast\", \"Backtest\", \"Decision\", \"Protection\", \"Metrics\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "cultures": [
+      {
+        "name": "en-US",
+        "linguisticMetadata": {
+          "content": {
+            "Entities": {
+              "backtest.model": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Backtest",
+                    "ConceptualProperty": "model"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Model": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "backtest.origin": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Backtest",
+                    "ConceptualProperty": "origin"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Forecast origin": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "date.date": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Date",
+                    "ConceptualProperty": "Date"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Target date": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "date.year_month": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Date",
+                    "ConceptualProperty": "Year Month"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Month": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "decision.attention_flag": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Decision",
+                    "ConceptualProperty": "attention_flag"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Attention flag": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "forecast.horizon": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Forecast",
+                    "ConceptualProperty": "horizon"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Horizon day": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "historical.campaign_display": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Historical",
+                    "ConceptualProperty": "Campaign Display"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Campaign": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "historical.campaign_planning": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Historical",
+                    "ConceptualProperty": "Campaign Planning"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Campaign group": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.backtest_actual": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Backtest Actual"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Actual": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.backtest_forecast": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Backtest Forecast"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Forecast": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.closing_on_hand": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Closing On Hand"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Closing units": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.days_of_supply_proxy": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Days of Supply Proxy"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Days of supply": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.demand_units": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Demand Units"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Demand": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.empirical_protection": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Empirical Protection"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Historical coverage": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.forecast_demand": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Forecast Demand"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Forecast demand": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.indicative_order_gap": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Indicative Order Gap"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Gap units": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.lead_time_risk_series": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Lead Time Risk Series"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Lead-time risk": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.lost_demand_share": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Lost Demand Share"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Demand lost %": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.lost_units": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Lost Units"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Lost units": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.protection_target": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Protection Target"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "95% target": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.safety_stock": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Safety Stock"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Safety stock": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.sales_units": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Sales Units"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Units sold": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "metrics.stockout_rate": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Metrics",
+                    "ConceptualProperty": "Stockout Rate"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Stockout rate": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "product.product_id": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Product",
+                    "ConceptualProperty": "Product ID"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Product": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "store.store_id": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Store",
+                    "ConceptualProperty": "Store ID"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Store": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              }
+            },
+            "Language": "en-US",
+            "Version": "2.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "discourageImplicitMeasures": true,
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          },
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          }
+        ],
+        "expression": "\"C:\\Users\\nikhi\\OneDrive\\Desktop\\Documents\\OMG\\data\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "kind": "m",
+        "lineageTag": "ca1c7a82-0a6a-4a7a-bcd5-8d05009ad549"
+      }
+    ],
+    "relationships": [
+      {
+        "name": "Historical_Date",
+        "fromColumn": "Date",
+        "fromTable": "Historical",
+        "toColumn": "Date",
+        "toTable": "Date"
+      },
+      {
+        "name": "Historical_Store",
+        "fromColumn": "Store ID",
+        "fromTable": "Historical",
+        "toColumn": "Store ID",
+        "toTable": "Store"
+      },
+      {
+        "name": "Historical_Product",
+        "fromColumn": "Product ID",
+        "fromTable": "Historical",
+        "toColumn": "Product ID",
+        "toTable": "Product"
+      },
+      {
+        "name": "Forecast_Date",
+        "fromColumn": "Date",
+        "fromTable": "Forecast",
+        "toColumn": "Date",
+        "toTable": "Date"
+      },
+      {
+        "name": "Forecast_Store",
+        "fromColumn": "Store ID",
+        "fromTable": "Forecast",
+        "toColumn": "Store ID",
+        "toTable": "Store"
+      },
+      {
+        "name": "Forecast_Product",
+        "fromColumn": "Product ID",
+        "fromTable": "Forecast",
+        "toColumn": "Product ID",
+        "toTable": "Product"
+      },
+      {
+        "name": "Backtest_Date",
+        "fromColumn": "Date",
+        "fromTable": "Backtest",
+        "toColumn": "Date",
+        "toTable": "Date"
+      },
+      {
+        "name": "Backtest_Store",
+        "fromColumn": "Store ID",
+        "fromTable": "Backtest",
+        "toColumn": "Store ID",
+        "toTable": "Store"
+      },
+      {
+        "name": "Backtest_Product",
+        "fromColumn": "Product ID",
+        "fromTable": "Backtest",
+        "toColumn": "Product ID",
+        "toTable": "Product"
+      },
+      {
+        "name": "Decision_Date",
+        "fromColumn": "Snapshot Date",
+        "fromTable": "Decision",
+        "toColumn": "Date",
+        "toTable": "Date"
+      },
+      {
+        "name": "Decision_Store",
+        "fromColumn": "Store ID",
+        "fromTable": "Decision",
+        "toColumn": "Store ID",
+        "toTable": "Store"
+      },
+      {
+        "name": "Decision_Product",
+        "fromColumn": "Product ID",
+        "fromTable": "Decision",
+        "toColumn": "Product ID",
+        "toTable": "Product"
+      },
+      {
+        "name": "Protection_Date",
+        "fromColumn": "origin",
+        "fromTable": "Protection",
+        "toColumn": "Date",
+        "toTable": "Date"
+      },
+      {
+        "name": "Protection_Store",
+        "fromColumn": "Store ID",
+        "fromTable": "Protection",
+        "toColumn": "Store ID",
+        "toTable": "Store"
+      },
+      {
+        "name": "Protection_Product",
+        "fromColumn": "Product ID",
+        "fromTable": "Protection",
+        "toColumn": "Product ID",
+        "toTable": "Product"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Date",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "isKey": true,
+            "lineageTag": "9fbcec76-8f8f-41e6-b4c6-06b38a4f6fdb",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "lineageTag": "6e127f65-9120-4d16-bd55-0a9ae28fbc93",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month Number",
+            "dataType": "int64",
+            "lineageTag": "a5a1b614-2185-4b81-b826-1057a3e1ed5b",
+            "sourceColumn": "Month Number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year Month",
+            "dataType": "string",
+            "lineageTag": "f84b5b87-daae-4a1f-be03-e591a4647174",
+            "sourceColumn": "Year Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month Name",
+            "dataType": "string",
+            "lineageTag": "8db75de5-be94-4ca4-a6c7-33b6e080aa68",
+            "sortByColumn": "Month Number",
+            "sourceColumn": "Month Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Day Name",
+            "dataType": "string",
+            "lineageTag": "330df320-cfd0-4d55-907d-0d584e17a986",
+            "sortByColumn": "Day of Week",
+            "sourceColumn": "Day Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Day of Week",
+            "dataType": "int64",
+            "lineageTag": "f5a14a08-e1ff-4000-a6db-a7d4d912225d",
+            "sourceColumn": "Day of Week",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Is Weekend",
+            "dataType": "int64",
+            "lineageTag": "a500667d-8797-4c5e-aeb2-2712ced0a570",
+            "sourceColumn": "Is Weekend",
+            "summarizeBy": "none"
+          }
+        ],
+        "dataCategory": "Time",
+        "lineageTag": "76592e37-e1d0-4856-ba20-9dadd08d2107",
+        "partitions": [
+          {
+            "name": "Date",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Date.csv\"), [Delimiter=\",\", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    BlanksAsNull = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(BlanksAsNull, {{\"Date\", type date}, {\"Year\", Int64.Type}, {\"Month Number\", Int64.Type}, {\"Year Month\", type text}, {\"Month Name\", type text}, {\"Day Name\", type text}, {\"Day of Week\", Int64.Type}, {\"Is Weekend\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Store",
+        "columns": [
+          {
+            "name": "Store ID",
+            "dataType": "string",
+            "isKey": true,
+            "lineageTag": "6847f59a-6eb1-4332-b102-5ba1e560316c",
+            "sourceColumn": "Store ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Region",
+            "dataType": "string",
+            "lineageTag": "a6c1f435-d081-4be1-8c8e-ead86c1ec44d",
+            "sourceColumn": "Region",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "54997b7d-3d46-449f-82e3-3d3477e3e8bc",
+        "partitions": [
+          {
+            "name": "Store",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Store.csv\"), [Delimiter=\",\", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    BlanksAsNull = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(BlanksAsNull, {{\"Store ID\", type text}, {\"Region\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Product",
+        "columns": [
+          {
+            "name": "Product ID",
+            "dataType": "string",
+            "isKey": true,
+            "lineageTag": "3d4b5fe5-10b9-46e5-b371-750fa5d356d3",
+            "sourceColumn": "Product ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "lineageTag": "9bfa5ff6-87fc-4be5-ab87-81048a4c2fcf",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "f525a4df-eb72-4fe0-8cf6-ad1df4871cf6",
+        "partitions": [
+          {
+            "name": "Product",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Product.csv\"), [Delimiter=\",\", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    BlanksAsNull = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(BlanksAsNull, {{\"Product ID\", type text}, {\"Category\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Scenario",
+        "columns": [
+          {
+            "name": "Scenario",
+            "dataType": "string",
+            "lineageTag": "4ebfe34f-9823-4ac3-99be-97c474bcd5a4",
+            "sourceColumn": "Scenario",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "ec9a9a79-5612-4fec-bcd0-408621e26625",
+        "partitions": [
+          {
+            "name": "Scenario",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Scenario.csv\"), [Delimiter=\",\", Columns=1, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    BlanksAsNull = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(BlanksAsNull, {{\"Scenario\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Historical",
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "isHidden": true,
+            "lineageTag": "abce0bd8-c9b7-4f9a-a7a8-136fa8682f42",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Store ID",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "cdf4bb8d-5558-4a70-9c85-68df27ea51ee",
+            "sourceColumn": "Store ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Product ID",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "112f4d7f-c279-4eb9-90dc-04d66381612c",
+            "sourceColumn": "Product ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Weather Condition",
+            "dataType": "string",
+            "lineageTag": "dc66e58d-76d4-4cb3-8206-eb48c52c761a",
+            "sourceColumn": "Weather Condition",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Seasonality",
+            "dataType": "string",
+            "lineageTag": "42890263-1438-4c3f-80bb-f12a3940c4cf",
+            "sourceColumn": "Seasonality",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Demand",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "a6ea3759-86ab-42dc-a789-021b9014aa56",
+            "sourceColumn": "Demand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Units Sold",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "146c544c-366a-4cd8-843d-d0f616ada8b7",
+            "sourceColumn": "Units Sold",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Price",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "e77ed46a-8b28-4242-af1c-eda99ea53cbb",
+            "sourceColumn": "Price",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Discount",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "dfc07140-14ff-468f-b991-5d3cb6afd2bf",
+            "sourceColumn": "Discount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Competitor Pricing",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "e1696022-21a8-4fed-afe7-fc138c43b7e5",
+            "sourceColumn": "Competitor Pricing",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Inventory Level",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "cdc439af-c249-41e9-ad36-65730bb2c8aa",
+            "sourceColumn": "Inventory Level",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Promotion",
+            "dataType": "int64",
+            "lineageTag": "f6acf61c-6a96-44a2-b565-85f06d56b2be",
+            "sourceColumn": "Promotion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Campaign Key",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "e611525f-103f-4b30-91b2-7f5dc875eafa",
+            "sourceColumn": "Campaign Key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Campaign Name",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "5f7c8b2c-e858-4413-976e-77baaf42fa5a",
+            "sourceColumn": "Campaign Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Campaign Type",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "413f8a4b-809b-46c9-98b0-e1c4530607cd",
+            "sourceColumn": "Campaign Type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stockout Flag",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "19e53a47-24d2-49fa-baee-f87c7be3d35f",
+            "sourceColumn": "Stockout Flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Epidemic",
+            "dataType": "int64",
+            "lineageTag": "06251f04-d63f-4e5a-aadd-880f8ad6ac6a",
+            "sourceColumn": "Epidemic",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Lost Demand",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "868b1bc4-e0dc-4a14-b346-a887cf878b2d",
+            "sourceColumn": "Lost Demand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Campaign Display",
+            "dataType": "string",
+            "lineageTag": "3cc8bf44-c2e6-407b-9335-a20de584e857",
+            "sourceColumn": "Campaign Display",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Campaign Planning",
+            "dataType": "string",
+            "lineageTag": "b695b6ac-74d1-47ba-adf5-4be58626e6b1",
+            "sourceColumn": "Campaign Planning",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "ec35c330-12ce-417c-ad9d-46a3cc19f1a2",
+        "partitions": [
+          {
+            "name": "Historical",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Historical.csv\"), [Delimiter=\",\", Columns=20, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    BlanksAsNull = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(BlanksAsNull, {{\"Date\", type date}, {\"Store ID\", type text}, {\"Product ID\", type text}, {\"Weather Condition\", type text}, {\"Seasonality\", type text}, {\"Demand\", Int64.Type}, {\"Units Sold\", Int64.Type}, {\"Price\", type number}, {\"Discount\", type number}, {\"Competitor Pricing\", type number}, {\"Inventory Level\", Int64.Type}, {\"Promotion\", Int64.Type}, {\"Campaign Key\", type number}, {\"Campaign Name\", type text}, {\"Campaign Type\", type text}, {\"Stockout Flag\", Int64.Type}, {\"Epidemic\", Int64.Type}, {\"Lost Demand\", Int64.Type}, {\"Campaign Display\", type text}, {\"Campaign Planning\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Forecast",
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "isHidden": true,
+            "lineageTag": "c0af6229-3fc6-466f-9e68-cf2b01a7c783",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Store ID",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "0f30976b-7da7-4c0f-a5ca-cf4917c3e77f",
+            "sourceColumn": "Store ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Product ID",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "c1e334c1-e87f-4c38-a1fe-d27cdf9d8964",
+            "sourceColumn": "Product ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Promotion",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "089efd60-9e26-46b7-b688-1b710113dda1",
+            "sourceColumn": "Promotion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Epidemic",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "5c3594d5-214f-4477-b9b5-4fdc0b8b53bb",
+            "sourceColumn": "Epidemic",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "origin",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "isHidden": true,
+            "lineageTag": "def78edf-cb72-497c-9829-b2af72ec881f",
+            "sourceColumn": "origin",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "horizon",
+            "dataType": "int64",
+            "lineageTag": "521e4a1a-4aa4-4ce6-9e77-a34c7ba3a84e",
+            "sourceColumn": "horizon",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "37333123-9822-418e-924d-4eef2acdbce7",
+            "sourceColumn": "model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "forecast",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "eda42c21-4344-4067-9274-146345c32d84",
+            "sourceColumn": "forecast",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "regime",
+            "dataType": "string",
+            "lineageTag": "53380503-f232-4069-8141-182fd8f4a731",
+            "sourceColumn": "regime",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "band",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "1c3add03-7833-4e78-a17d-dee498e75156",
+            "sourceColumn": "band",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "lo90",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "8dd42e97-6c52-4dd9-8b1a-97d18b96e41f",
+            "sourceColumn": "lo90",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "hi90",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "77e3752e-9cab-40d8-920d-142455bb5fc5",
+            "sourceColumn": "hi90",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "scenario",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "dd2eba04-5c2b-4da5-aa55-7a8ed8b0c409",
+            "sourceColumn": "scenario",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "95099c48-0d26-4530-a333-1b73ae596d4e",
+        "partitions": [
+          {
+            "name": "Forecast",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Forecast.csv\"), [Delimiter=\",\", Columns=14, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    BlanksAsNull = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(BlanksAsNull, {{\"Date\", type date}, {\"Store ID\", type text}, {\"Product ID\", type text}, {\"Promotion\", Int64.Type}, {\"Epidemic\", Int64.Type}, {\"origin\", type date}, {\"horizon\", Int64.Type}, {\"model\", type text}, {\"forecast\", type number}, {\"regime\", type text}, {\"band\", type text}, {\"lo90\", type number}, {\"hi90\", type number}, {\"scenario\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Backtest",
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "isHidden": true,
+            "lineageTag": "21b19b85-2600-4861-a759-b31cd75a5d66",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Store ID",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "dc7a2d14-82e6-4a33-9bbc-d3447ddb8e28",
+            "sourceColumn": "Store ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Product ID",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "4288f576-1a11-4262-acf7-0f46d0cace3b",
+            "sourceColumn": "Product ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Promotion",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "65e52c44-9525-4ff4-996a-ae09cc325db6",
+            "sourceColumn": "Promotion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Epidemic",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "e44229e8-32c6-4718-b6da-7c5aa05c34f7",
+            "sourceColumn": "Epidemic",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "origin",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "b1e62892-3bb9-47d3-9b6e-b6eed52d13cb",
+            "sourceColumn": "origin",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "horizon",
+            "dataType": "int64",
+            "lineageTag": "cf4c2a44-532e-4d43-b34c-19201f3efd34",
+            "sourceColumn": "horizon",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model",
+            "dataType": "string",
+            "lineageTag": "59ec9ce0-0306-4078-bbaa-697306abf79a",
+            "sourceColumn": "model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "forecast",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "76790bc3-125c-46bc-8691-b4e3de997da9",
+            "sourceColumn": "forecast",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Demand",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "5f39f8df-833d-4e77-807b-e9d29f89f049",
+            "sourceColumn": "Demand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Campaign Name",
+            "dataType": "string",
+            "lineageTag": "5aa8c91d-c4d9-48e2-aae4-ec2ddd86fab0",
+            "sourceColumn": "Campaign Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "phase",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "8e8be5ff-11b4-4987-8a15-6767b8520546",
+            "sourceColumn": "phase",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "regime",
+            "dataType": "string",
+            "lineageTag": "e069b63f-c6f9-40ee-b55f-80c19708b956",
+            "sourceColumn": "regime",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "horizon_band",
+            "dataType": "string",
+            "lineageTag": "ad9fd3a6-e512-4b1b-8cef-39fd60fc34a2",
+            "sourceColumn": "horizon_band",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "lo90",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "77ab721b-b07c-46fe-b0eb-d16dc2a373bf",
+            "sourceColumn": "lo90",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "hi90",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "0c0da728-462a-4c44-b41c-535a973b0227",
+            "sourceColumn": "hi90",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "covered",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "b7fa26eb-ae8d-4f57-846d-a6214a7ab449",
+            "sourceColumn": "covered",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "width",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "b6037b32-e064-427f-af44-c6de66a8cae3",
+            "sourceColumn": "width",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Absolute Error",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "f37e35d4-c8a3-4211-b1dd-0c354ef74a50",
+            "sourceColumn": "Absolute Error",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Signed Error",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "a6b70e54-5ff9-498d-970b-4bd9e6159ce7",
+            "sourceColumn": "Signed Error",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Squared Error",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "022d4ded-58ab-4461-8038-ff80fc99d743",
+            "sourceColumn": "Squared Error",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "7e753491-7e58-48db-8f72-742e58297e8c",
+        "partitions": [
+          {
+            "name": "Backtest",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Backtest.csv\"), [Delimiter=\",\", Columns=21, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    BlanksAsNull = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(BlanksAsNull, {{\"Date\", type date}, {\"Store ID\", type text}, {\"Product ID\", type text}, {\"Promotion\", Int64.Type}, {\"Epidemic\", Int64.Type}, {\"origin\", type date}, {\"horizon\", Int64.Type}, {\"model\", type text}, {\"forecast\", type number}, {\"Demand\", Int64.Type}, {\"Campaign Name\", type text}, {\"phase\", type text}, {\"regime\", type text}, {\"horizon_band\", type text}, {\"lo90\", type number}, {\"hi90\", type number}, {\"covered\", type number}, {\"width\", type number}, {\"Absolute Error\", type number}, {\"Signed Error\", type number}, {\"Squared Error\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Decision",
+        "columns": [
+          {
+            "name": "Snapshot Date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "isHidden": true,
+            "lineageTag": "e2739cf6-d705-497d-ada2-6a8f6087c035",
+            "sourceColumn": "Snapshot Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Store ID",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "9421b3bc-f79f-446a-b5a3-78da829edc7e",
+            "sourceColumn": "Store ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Product ID",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "a067a69f-9827-4059-92d2-8125af0c16bb",
+            "sourceColumn": "Product ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "closing_on_hand",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "00d269b1-21a1-45a6-8d02-c870d87597b9",
+            "sourceColumn": "closing_on_hand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "recent_30d_demand",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "868847ca-f91d-46f8-9d52-2b0c82bc51e6",
+            "sourceColumn": "recent_30d_demand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "recent_30d_sales",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "c6fe3e28-41f4-4202-8cf8-f450e87b52c8",
+            "sourceColumn": "recent_30d_sales",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "recent_30d_lost",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "f80a4625-31db-4a4a-b79b-81e7dc227caa",
+            "sourceColumn": "recent_30d_lost",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avg_closing_inventory",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "eb070b51-75cb-437e-9ed6-e79f7aff420c",
+            "sourceColumn": "avg_closing_inventory",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "recent_stockout_rows",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "9f9bc8b7-6d57-4c73-8d08-eb51a259993d",
+            "sourceColumn": "recent_stockout_rows",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "historical_stockout_rows",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "9de80dfd-1bed-48f5-b6d3-8e7485f47175",
+            "sourceColumn": "historical_stockout_rows",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "historical_lost_units",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "e9daa190-ef6a-4f4d-b0b8-e52ecbe14292",
+            "sourceColumn": "historical_lost_units",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "historical_rows",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "9130572e-0c0c-4cc4-8a00-a10f1435c7c4",
+            "sourceColumn": "historical_rows",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "forecast_60d_demand",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "1d19ad4c-c133-4a02-af03-711cf072c93b",
+            "sourceColumn": "forecast_60d_demand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "forecast_lead_demand",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "f0039da4-3264-49d7-ac5f-450246d2fdc4",
+            "sourceColumn": "forecast_lead_demand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "forecast_protection_demand",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "b8378df5-08f2-4667-b57f-12b85ab891bf",
+            "sourceColumn": "forecast_protection_demand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "forecast_30d_demand",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "927ca17d-73d3-4147-85d9-5399c73ddb93",
+            "sourceColumn": "forecast_30d_demand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "safety_stock",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "aa5d6df2-bfb8-40ab-9efd-384c9fe4e419",
+            "sourceColumn": "safety_stock",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "assumed_inbound",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "fe5595ee-9561-456e-8b0e-57985d9a9a45",
+            "sourceColumn": "assumed_inbound",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "assumed_backorders",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "384badc6-1c1b-4a74-aeba-b9a07bf54974",
+            "sourceColumn": "assumed_backorders",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "inventory_position_proxy",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "b63ca4f1-eb27-4cfd-82cd-c1aa810e5c54",
+            "sourceColumn": "inventory_position_proxy",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "days_supply_proxy",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "7c5a1e89-2df6-4bdc-8cdc-129dd1a0d793",
+            "sourceColumn": "days_supply_proxy",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "forecast_gap_30d",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "ae4d5e86-b706-4232-9ea9-55239ee3fd79",
+            "sourceColumn": "forecast_gap_30d",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "order_up_to_scenario",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "2e7aef25-e2d6-4063-9ba2-7ce90c8e84c2",
+            "sourceColumn": "order_up_to_scenario",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "indicative_order_gap",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "f80a32e4-6b0f-4535-8e4a-21b38fc637f4",
+            "sourceColumn": "indicative_order_gap",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "lead_time_risk",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "7aed3d9b-4c80-44d2-8298-077c72eb0bf7",
+            "sourceColumn": "lead_time_risk",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "excess_30d_exposure",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "3c429d6c-9652-44e3-9126-31023c227412",
+            "sourceColumn": "excess_30d_exposure",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "historical_stockout_rate",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "fdabcfb6-1c8c-465e-8848-f7fe3958c276",
+            "sourceColumn": "historical_stockout_rate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "recurring_stockout",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "92efb4e4-d673-4116-934b-0feb09a7728c",
+            "sourceColumn": "recurring_stockout",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "high_lost_contribution",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "1be5b319-a9c1-4ec4-ada8-010aad80a855",
+            "sourceColumn": "high_lost_contribution",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "attention_flag",
+            "dataType": "string",
+            "lineageTag": "02c8c872-3cac-44ba-a740-63f2c9861f53",
+            "sourceColumn": "attention_flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "scenario",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "837903c4-59c5-474d-b123-396656ab61d5",
+            "sourceColumn": "scenario",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "99839e3a-6a94-4d02-a3b0-8c23b6f8f24c",
+        "partitions": [
+          {
+            "name": "Decision",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Decision.csv\"), [Delimiter=\",\", Columns=31, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    BlanksAsNull = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(BlanksAsNull, {{\"Snapshot Date\", type date}, {\"Store ID\", type text}, {\"Product ID\", type text}, {\"closing_on_hand\", Int64.Type}, {\"recent_30d_demand\", Int64.Type}, {\"recent_30d_sales\", Int64.Type}, {\"recent_30d_lost\", Int64.Type}, {\"avg_closing_inventory\", type number}, {\"recent_stockout_rows\", Int64.Type}, {\"historical_stockout_rows\", Int64.Type}, {\"historical_lost_units\", Int64.Type}, {\"historical_rows\", Int64.Type}, {\"forecast_60d_demand\", type number}, {\"forecast_lead_demand\", type number}, {\"forecast_protection_demand\", type number}, {\"forecast_30d_demand\", type number}, {\"safety_stock\", type number}, {\"assumed_inbound\", Int64.Type}, {\"assumed_backorders\", Int64.Type}, {\"inventory_position_proxy\", Int64.Type}, {\"days_supply_proxy\", type number}, {\"forecast_gap_30d\", type number}, {\"order_up_to_scenario\", Int64.Type}, {\"indicative_order_gap\", Int64.Type}, {\"lead_time_risk\", Int64.Type}, {\"excess_30d_exposure\", Int64.Type}, {\"historical_stockout_rate\", type number}, {\"recurring_stockout\", Int64.Type}, {\"high_lost_contribution\", Int64.Type}, {\"attention_flag\", type text}, {\"scenario\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Protection",
+        "columns": [
+          {
+            "name": "origin",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "isHidden": true,
+            "lineageTag": "de3294f9-7422-4035-94b8-40c00e777df7",
+            "sourceColumn": "origin",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Store ID",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "916882c7-2f6e-4d64-a90b-96ee8e10874c",
+            "sourceColumn": "Store ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Product ID",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "23d00f1c-8bca-4b06-a9b4-6d75f18c12d5",
+            "sourceColumn": "Product ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "days",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "262b579c-0c33-4caf-8cbf-c7313fcfe6f1",
+            "sourceColumn": "days",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "actual",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "71bbb621-0649-4ec9-bb18-9de1ff45ab9a",
+            "sourceColumn": "actual",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "pred",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "b382a7de-2bab-4e78-bbc6-cd07aab008b5",
+            "sourceColumn": "pred",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "error",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "ef2df6f2-6fe2-4728-9493-ef1a5b9a73e0",
+            "sourceColumn": "error",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promo",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "fec6cab7-2fe0-4290-a161-af0b9460b09d",
+            "sourceColumn": "promo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "epidemic",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "c5eb9dec-5a5d-4d7a-b74a-7120c90b3558",
+            "sourceColumn": "epidemic",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "n",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "87730879-2b6f-4d8d-b11f-9a064ce5f4c5",
+            "sourceColumn": "n",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "safety_stock",
+            "dataType": "double",
+            "isHidden": true,
+            "lineageTag": "2f33274f-5b6a-4fea-bc62-99aee3d3bc7e",
+            "sourceColumn": "safety_stock",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "protected",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "0c7047de-1467-485a-bad6-7aa9916f97b8",
+            "sourceColumn": "protected",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "90cdc9c0-9e09-49ab-8916-5f1684e006e8",
+        "partitions": [
+          {
+            "name": "Protection",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Protection.csv\"), [Delimiter=\",\", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    BlanksAsNull = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),",
+                "    Typed = Table.TransformColumnTypes(BlanksAsNull, {{\"origin\", type date}, {\"Store ID\", type text}, {\"Product ID\", type text}, {\"days\", Int64.Type}, {\"actual\", Int64.Type}, {\"pred\", type number}, {\"error\", type number}, {\"promo\", Int64.Type}, {\"epidemic\", Int64.Type}, {\"n\", Int64.Type}, {\"safety_stock\", type number}, {\"protected\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Metrics",
+        "columns": [
+          {
+            "name": "Placeholder",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "bc4e602b-ed07-4048-8b97-78eb3c35484b",
+            "sourceColumn": "Placeholder",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "071e5b0b-347b-4efd-9a9e-d19dfabba23a",
+        "measures": [
+          {
+            "name": "Demand Units",
+            "displayFolder": "Historical",
+            "expression": "SUM('Historical'[Demand])",
+            "formatString": "#,0",
+            "lineageTag": "1defe9fe-5602-4b2d-b3d8-8b6a900dc31f"
+          },
+          {
+            "name": "Sales Units",
+            "displayFolder": "Historical",
+            "expression": "SUM('Historical'[Units Sold])",
+            "formatString": "#,0",
+            "lineageTag": "198b4f04-d5c5-4709-9c53-0706ecd319d0"
+          },
+          {
+            "name": "Lost Units",
+            "displayFolder": "Historical",
+            "expression": "SUM('Historical'[Lost Demand])",
+            "formatString": "#,0",
+            "lineageTag": "3183b589-7fab-4d93-9d20-583ce97b6143"
+          },
+          {
+            "name": "Fulfilment Rate",
+            "displayFolder": "Historical",
+            "expression": "DIVIDE([Sales Units], [Demand Units])",
+            "formatString": "0.00%;-0.00%;0.00%",
+            "lineageTag": "c642f9c1-78c1-44f0-868a-6e24487a6b2f"
+          },
+          {
+            "name": "Lost Demand Share",
+            "displayFolder": "Historical",
+            "expression": "DIVIDE([Lost Units], [Demand Units])",
+            "formatString": "0.00%;-0.00%;0.00%",
+            "lineageTag": "87c6d514-4582-4be8-9d02-957b6b4ecd80"
+          },
+          {
+            "name": "Historical Rows",
+            "displayFolder": "Historical",
+            "expression": "COUNTROWS('Historical')",
+            "formatString": "#,0",
+            "lineageTag": "aaf432b3-07a4-47c1-a182-1ff2dc1c4245"
+          },
+          {
+            "name": "Stockout Rows",
+            "displayFolder": "Historical",
+            "expression": "SUM('Historical'[Stockout Flag])",
+            "formatString": "#,0",
+            "lineageTag": "f86b6027-295f-4795-b3be-a13a09d37bba"
+          },
+          {
+            "name": "Stockout Rate",
+            "displayFolder": "Historical",
+            "expression": "DIVIDE([Stockout Rows], [Historical Rows])",
+            "formatString": "0.00%;-0.00%;0.00%",
+            "lineageTag": "da639406-760b-41fd-a3b0-5404d0b95a3d"
+          },
+          {
+            "name": "Ending Stock Date",
+            "description": "Last available historical date in the current filter context; no future carry-forward.",
+            "displayFolder": "Historical",
+            "expression": "MAX('Historical'[Date])",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "e257096d-38ab-43b2-9784-6e9cd2aa8efd"
+          },
+          {
+            "name": "Ending Stock",
+            "description": "Semi-additive: sum stores and products only at one last visible historical date; never across dates.",
+            "displayFolder": "Historical",
+            "expression": [
+              "VAR d = [Ending Stock Date]",
+              "RETURN IF(NOT ISBLANK(d), CALCULATE(SUM('Historical'[Inventory Level]), KEEPFILTERS('Date'[Date] = d)))"
+            ],
+            "formatString": "#,0",
+            "lineageTag": "eaa488e8-fb30-4d3b-88bf-63176f32890f"
+          },
+          {
+            "name": "Stock Snapshot Label",
+            "description": "Dynamic as-of label",
+            "displayFolder": "Historical",
+            "expression": "VAR d = [Ending Stock Date] RETURN IF(ISBLANK(d), \"No historical snapshot\", \"Ending stock as of \" & FORMAT(d,\"yyyy-mm-dd\"))",
+            "lineageTag": "eba24468-576b-49c2-8551-14185dd31645"
+          },
+          {
+            "name": "Promotional Demand",
+            "displayFolder": "Campaign",
+            "expression": "CALCULATE([Demand Units], KEEPFILTERS('Historical'[Promotion] = 1))",
+            "formatString": "#,0",
+            "lineageTag": "475eaea8-fd48-440e-a0c1-fec09080f230"
+          },
+          {
+            "name": "Promotional Lost Units",
+            "displayFolder": "Campaign",
+            "expression": "CALCULATE([Lost Units], KEEPFILTERS('Historical'[Promotion] = 1))",
+            "formatString": "#,0",
+            "lineageTag": "a4ea852a-1302-464e-b396-7ae8cab2877e"
+          },
+          {
+            "name": "Promotion Share of Lost Demand",
+            "displayFolder": "Campaign",
+            "expression": "DIVIDE([Promotional Lost Units], [Lost Units])",
+            "formatString": "0.00%;-0.00%;0.00%",
+            "lineageTag": "3c664767-0aa8-4be6-a695-c9cfa5b1a764"
+          },
+          {
+            "name": "Understocked Campaign Lost Units",
+            "displayFolder": "Campaign",
+            "expression": "CALCULATE([Lost Units], KEEPFILTERS('Historical'[Campaign Planning] = \"Understocked\"))",
+            "formatString": "#,0",
+            "lineageTag": "e8933058-9807-4869-970a-923dd118ffb5"
+          },
+          {
+            "name": "Understocked Share of Lost Demand",
+            "displayFolder": "Campaign",
+            "expression": "DIVIDE([Understocked Campaign Lost Units], [Lost Units])",
+            "formatString": "0.00%;-0.00%;0.00%",
+            "lineageTag": "cb5e6d90-5b88-4d24-841b-50f43189e9f0"
+          },
+          {
+            "name": "Selected Scenario",
+            "displayFolder": "Forecast",
+            "expression": "IF(NOT ISFILTERED('Scenario'[Scenario]), \"baseline\", SELECTEDVALUE('Scenario'[Scenario]))",
+            "isHidden": true,
+            "lineageTag": "fe85a8ee-704c-4d93-b437-38efb22b5721"
+          },
+          {
+            "name": "Scenario Label",
+            "displayFolder": "Forecast",
+            "expression": "VAR s = [Selected Scenario] RETURN IF(ISBLANK(s), \"Scenario: select exactly one\", \"Scenario: \" & s & IF(NOT ISFILTERED('Scenario'[Scenario]), \" (default)\", \"\"))",
+            "lineageTag": "fff03325-ffa0-41f6-80bf-6ae3e9e34b0c"
+          },
+          {
+            "name": "Forecast Demand",
+            "displayFolder": "Forecast",
+            "expression": [
+              "VAR s = [Selected Scenario]",
+              "RETURN IF(NOT ISBLANK(s), CALCULATE(SUM('Forecast'[forecast]), KEEPFILTERS(TREATAS({s}, 'Forecast'[scenario]))))"
+            ],
+            "formatString": "#,0",
+            "lineageTag": "3593fe26-0148-4395-a240-31279c3a88ca"
+          },
+          {
+            "name": "Forecast Rows",
+            "displayFolder": "Forecast",
+            "expression": "VAR s = [Selected Scenario] RETURN IF(NOT ISBLANK(s), CALCULATE(COUNTROWS('Forecast'), KEEPFILTERS(TREATAS({s}, 'Forecast'[scenario]))))",
+            "formatString": "#,0",
+            "lineageTag": "cf526397-35b4-461c-9cf3-124d7aaa39c8"
+          },
+          {
+            "name": "Forecast Days",
+            "displayFolder": "Forecast",
+            "expression": "VAR s = [Selected Scenario] RETURN IF(NOT ISBLANK(s), CALCULATE(DISTINCTCOUNT('Forecast'[Date]), KEEPFILTERS(TREATAS({s}, 'Forecast'[scenario]))))",
+            "formatString": "#,0",
+            "lineageTag": "58607653-0d6a-4599-8de3-c0382a88f75d"
+          },
+          {
+            "name": "Forecast Model Label",
+            "displayFolder": "Forecast",
+            "expression": "\"Model: Poisson scenario\"",
+            "lineageTag": "db3cda32-b1e9-44fc-be8b-8c29fe544503"
+          },
+          {
+            "name": "Forecast Origin Label",
+            "displayFolder": "Forecast",
+            "expression": "\"Forecast origin: 2024-03-31\"",
+            "lineageTag": "b5287c9a-621c-4783-845e-08a643a5816d"
+          },
+          {
+            "name": "Forecast Horizon Label",
+            "displayFolder": "Forecast",
+            "expression": "\"Horizon: 60 days (Apr 1 - May 30, 2024)\"",
+            "lineageTag": "60022af2-b9b2-4385-8cc4-794658d7e5d6"
+          },
+          {
+            "name": "Forecast Scope Label",
+            "displayFolder": "Forecast",
+            "expression": "SWITCH([Selected Scenario], \"baseline\", \"Uncertainty: ordinary row-level 90% empirical bands\", \"stress\", \"Uncertainty: no bands for May 1-7 stress rows\", \"Uncertainty: select one scenario\")",
+            "lineageTag": "e681363d-8892-4fb5-a803-548753ae955f"
+          },
+          {
+            "name": "Forecast Assumption Label",
+            "displayFolder": "Forecast",
+            "expression": "SWITCH([Selected Scenario], \"baseline\", \"Inventory assumption: no promotion / epidemic\", \"stress\", \"Inventory assumption: hypothetical 3.5x May 1-7; no stress order policy\", \"Select one scenario\")",
+            "lineageTag": "50fa72b3-8aef-434b-9591-11dc5d872631"
+          },
+          {
+            "name": "Forecast Interval Rows",
+            "displayFolder": "Forecast",
+            "expression": "VAR s=[Selected Scenario] RETURN IF(NOT ISBLANK(s),CALCULATE(COUNT('Forecast'[lo90]),KEEPFILTERS(TREATAS({s},'Forecast'[scenario]))))",
+            "formatString": "#,0",
+            "lineageTag": "72d8623b-2486-47a3-849f-b54eb84119ef"
+          },
+          {
+            "name": "Forecast Interval Row Share",
+            "displayFolder": "Forecast",
+            "expression": "DIVIDE([Forecast Interval Rows],[Forecast Rows])",
+            "formatString": "0.00%;-0.00%;0.00%",
+            "lineageTag": "c3c2cb55-b52a-4d44-a8b2-ec858f2c9e72"
+          },
+          {
+            "name": "Row Lower 90",
+            "description": "Only valid for one store-product-date-scenario row; not additive.",
+            "displayFolder": "Forecast",
+            "expression": "VAR s=[Selected Scenario] RETURN IF([Forecast Rows]=1, CALCULATE(SELECTEDVALUE('Forecast'[lo90]),KEEPFILTERS(TREATAS({s},'Forecast'[scenario]))))",
+            "formatString": "#,0.00",
+            "lineageTag": "f56fe4f8-1672-43a2-be6e-75e438e99e30"
+          },
+          {
+            "name": "Row Upper 90",
+            "description": "Only valid for one store-product-date-scenario row; not additive.",
+            "displayFolder": "Forecast",
+            "expression": "VAR s=[Selected Scenario] RETURN IF([Forecast Rows]=1, CALCULATE(SELECTEDVALUE('Forecast'[hi90]),KEEPFILTERS(TREATAS({s},'Forecast'[scenario]))))",
+            "formatString": "#,0.00",
+            "lineageTag": "dfb43d0c-7659-40d7-b01e-7ab0e5e3f83a"
+          },
+          {
+            "name": "Selected Evaluation Model",
+            "displayFolder": "Backtest",
+            "expression": "IF(ISFILTERED('Backtest'[model]), SELECTEDVALUE('Backtest'[model]), \"Poisson scenario\")",
+            "isHidden": true,
+            "lineageTag": "3f8c2a2f-fb30-400d-889d-a619f0faf19d"
+          },
+          {
+            "name": "Backtest Actual",
+            "displayFolder": "Backtest",
+            "expression": "VAR k=[Selected Evaluation Model] RETURN IF(NOT ISBLANK(k),CALCULATE(SUM('Backtest'[Demand]),KEEPFILTERS('Backtest'[model]=k)))",
+            "formatString": "#,0",
+            "lineageTag": "afe43f04-0702-49cd-a106-f2db159aecef"
+          },
+          {
+            "name": "Backtest Forecast",
+            "displayFolder": "Backtest",
+            "expression": "VAR k=[Selected Evaluation Model] RETURN IF(NOT ISBLANK(k),CALCULATE(SUM('Backtest'[forecast]),KEEPFILTERS('Backtest'[model]=k)))",
+            "formatString": "#,0",
+            "lineageTag": "6a0bb06a-8fd3-461c-bfde-fb609a2f231c"
+          },
+          {
+            "name": "Absolute Error Units",
+            "displayFolder": "Backtest",
+            "expression": "VAR k=[Selected Evaluation Model] RETURN IF(NOT ISBLANK(k),CALCULATE(SUM('Backtest'[Absolute Error]),KEEPFILTERS('Backtest'[model]=k)))",
+            "formatString": "#,0.00",
+            "lineageTag": "32710b54-85ee-403e-9665-b74aacfa3442"
+          },
+          {
+            "name": "Signed Error Units",
+            "displayFolder": "Backtest",
+            "expression": "VAR k=[Selected Evaluation Model] RETURN IF(NOT ISBLANK(k),CALCULATE(SUM('Backtest'[Signed Error]),KEEPFILTERS('Backtest'[model]=k)))",
+            "formatString": "#,0.00",
+            "lineageTag": "15d806ef-f019-4cee-8d9c-81a5218aa2ce"
+          },
+          {
+            "name": "Squared Error Units",
+            "displayFolder": "Backtest",
+            "expression": "VAR k=[Selected Evaluation Model] RETURN IF(NOT ISBLANK(k),CALCULATE(SUM('Backtest'[Squared Error]),KEEPFILTERS('Backtest'[model]=k)))",
+            "formatString": "#,0.00",
+            "lineageTag": "8a08df7b-26f3-4a78-9c6f-61f2ef1cdd1b"
+          },
+          {
+            "name": "Covered Rows",
+            "displayFolder": "Backtest",
+            "expression": "VAR k=[Selected Evaluation Model] RETURN IF(NOT ISBLANK(k),CALCULATE(SUM('Backtest'[covered]),KEEPFILTERS('Backtest'[model]=k)))",
+            "formatString": "#,0",
+            "lineageTag": "9dd9ce91-af8e-4d3f-8675-3fb00829e799"
+          },
+          {
+            "name": "Backtest Rows",
+            "displayFolder": "Backtest",
+            "expression": "VAR k=[Selected Evaluation Model] RETURN IF(NOT ISBLANK(k),CALCULATE(COUNTROWS('Backtest'),KEEPFILTERS('Backtest'[model]=k)))",
+            "formatString": "#,0",
+            "lineageTag": "08911c7e-141f-4dd4-9729-463989e1f2e3"
+          },
+          {
+            "name": "WAPE",
+            "description": "Ratio of sums, computed in current model and dimensional filter context. No averaging of percentages.",
+            "displayFolder": "Backtest",
+            "expression": "DIVIDE([Absolute Error Units], [Backtest Actual])",
+            "formatString": "0.00%;-0.00%;0.00%",
+            "lineageTag": "6ae9c231-387d-4076-a311-7b961713bfb3"
+          },
+          {
+            "name": "MAE",
+            "displayFolder": "Backtest",
+            "expression": "DIVIDE([Absolute Error Units], [Backtest Rows])",
+            "formatString": "#,0.00",
+            "lineageTag": "50b6133a-de1f-4fa1-8dd5-6bf5cb4a1238"
+          },
+          {
+            "name": "RMSE",
+            "displayFolder": "Backtest",
+            "expression": "SQRT(DIVIDE([Squared Error Units], [Backtest Rows]))",
+            "formatString": "#,0.00",
+            "lineageTag": "a91a0536-98e6-444a-b2c9-0a56632f3390"
+          },
+          {
+            "name": "Bias",
+            "displayFolder": "Backtest",
+            "expression": "DIVIDE([Signed Error Units], [Backtest Actual])",
+            "formatString": "0.00%;-0.00%;0.00%",
+            "lineageTag": "a25bbe80-ced0-43ea-b02a-01d4277c8f03"
+          },
+          {
+            "name": "R Squared",
+            "displayFolder": "Backtest",
+            "expression": "VAR k=[Selected Evaluation Model] VAR n=[Backtest Rows] VAR s=[Backtest Actual] VAR sq=CALCULATE(SUMX('Backtest','Backtest'[Demand]*'Backtest'[Demand]),KEEPFILTERS('Backtest'[model]=k)) VAR sst=sq-DIVIDE(s*s,n) RETURN IF(NOT ISBLANK(k) && sst>0, 1-DIVIDE([Squared Error Units],sst))",
+            "formatString": "0.000",
+            "lineageTag": "35c4e627-14bf-4f50-97e1-5a5e21ee2d16"
+          },
+          {
+            "name": "Interval Evaluated Rows",
+            "displayFolder": "Backtest",
+            "expression": "VAR k=[Selected Evaluation Model] RETURN IF(k=\"Poisson scenario\", CALCULATE(COUNT('Backtest'[covered]),KEEPFILTERS('Backtest'[model]=k)))",
+            "formatString": "#,0",
+            "lineageTag": "72b6d20e-a68f-4074-93cd-e5fe62e13ed1"
+          },
+          {
+            "name": "Empirical Interval Coverage",
+            "displayFolder": "Backtest",
+            "expression": "DIVIDE([Covered Rows],[Interval Evaluated Rows])",
+            "formatString": "0.00%;-0.00%;0.00%",
+            "lineageTag": "a900e55d-defe-4606-9ac2-22ec6f3496f4"
+          },
+          {
+            "name": "Evaluation Model Label",
+            "displayFolder": "Backtest",
+            "expression": "\"Model: \" & COALESCE([Selected Evaluation Model],\"select exactly one\")",
+            "lineageTag": "aa27d183-a8b8-4e91-afa4-697dbb59c115"
+          },
+          {
+            "name": "Evaluation Origin Label",
+            "displayFolder": "Backtest",
+            "expression": "VAR d=SELECTEDVALUE('Backtest'[origin]) RETURN IF(NOT ISBLANK(d),\"Forecast origin: \" & FORMAT(d,\"yyyy-mm-dd\"),\"Forecast origins: Sep 30, Nov 29, Jan 28\")",
+            "lineageTag": "09243cd8-ccea-49e6-b94e-db02313d1a93"
+          },
+          {
+            "name": "Evaluation Horizon Label",
+            "displayFolder": "Backtest",
+            "expression": "VAR h=SELECTEDVALUE('Backtest'[horizon]) RETURN IF(NOT ISBLANK(h),\"Horizon: day \" & FORMAT(h,\"0\"),\"Horizon: fixed-origin days 1-60\")",
+            "lineageTag": "576ce672-a70e-4e25-9f95-642dfc3617f7"
+          },
+          {
+            "name": "Decision Date",
+            "displayFolder": "Inventory",
+            "expression": "IF([Selected Scenario]=\"baseline\", MAX('Decision'[Snapshot Date]))",
+            "formatString": "yyyy-mm-dd",
+            "isHidden": true,
+            "lineageTag": "9355af8d-56f6-4c91-ab53-a8a2786da6f5"
+          },
+          {
+            "name": "Closing On Hand",
+            "displayFolder": "Inventory",
+            "expression": "VAR d=[Decision Date] RETURN IF(NOT ISBLANK(d),CALCULATE(SUM('Decision'[closing_on_hand]),KEEPFILTERS('Date'[Date]=d),KEEPFILTERS('Decision'[scenario]=\"baseline\")))",
+            "formatString": "#,0",
+            "lineageTag": "1eb947fa-de65-4e42-871c-09739aeb4cf1"
+          },
+          {
+            "name": "Forecast Lead Demand",
+            "displayFolder": "Inventory",
+            "expression": "VAR d=[Decision Date] RETURN IF(NOT ISBLANK(d),CALCULATE(SUM('Decision'[forecast_lead_demand]),KEEPFILTERS('Date'[Date]=d),KEEPFILTERS('Decision'[scenario]=\"baseline\")))",
+            "formatString": "#,0",
+            "lineageTag": "90d82b09-9886-4b35-bbc5-0ea997a6bbb6"
+          },
+          {
+            "name": "Protection Demand",
+            "displayFolder": "Inventory",
+            "expression": "VAR d=[Decision Date] RETURN IF(NOT ISBLANK(d),CALCULATE(SUM('Decision'[forecast_protection_demand]),KEEPFILTERS('Date'[Date]=d),KEEPFILTERS('Decision'[scenario]=\"baseline\")))",
+            "formatString": "#,0",
+            "lineageTag": "20f427f9-ec5a-400c-8820-fa3d7f99608d"
+          },
+          {
+            "name": "Decision Forecast 30D",
+            "displayFolder": "Inventory",
+            "expression": "VAR d=[Decision Date] RETURN IF(NOT ISBLANK(d),CALCULATE(SUM('Decision'[forecast_30d_demand]),KEEPFILTERS('Date'[Date]=d),KEEPFILTERS('Decision'[scenario]=\"baseline\")))",
+            "formatString": "#,0",
+            "lineageTag": "478fd837-85c8-4432-b1de-f8095654b56a"
+          },
+          {
+            "name": "Safety Stock",
+            "displayFolder": "Inventory",
+            "expression": "VAR d=[Decision Date] RETURN IF(NOT ISBLANK(d),CALCULATE(SUM('Decision'[safety_stock]),KEEPFILTERS('Date'[Date]=d),KEEPFILTERS('Decision'[scenario]=\"baseline\")))",
+            "formatString": "#,0",
+            "lineageTag": "fcb02819-f99f-43a9-8fff-5b7a2c618052"
+          },
+          {
+            "name": "Target Inventory Position",
+            "displayFolder": "Inventory",
+            "expression": "VAR d=[Decision Date] RETURN IF(NOT ISBLANK(d),CALCULATE(SUM('Decision'[order_up_to_scenario]),KEEPFILTERS('Date'[Date]=d),KEEPFILTERS('Decision'[scenario]=\"baseline\")))",
+            "formatString": "#,0",
+            "lineageTag": "d1f39387-e6b2-4410-b3fd-fb94cfcf3cb5"
+          },
+          {
+            "name": "Inventory Position Proxy",
+            "displayFolder": "Inventory",
+            "expression": "VAR d=[Decision Date] RETURN IF(NOT ISBLANK(d),CALCULATE(SUM('Decision'[inventory_position_proxy]),KEEPFILTERS('Date'[Date]=d),KEEPFILTERS('Decision'[scenario]=\"baseline\")))",
+            "formatString": "#,0",
+            "lineageTag": "132e5d7c-1ea3-4e54-9275-4e9238bc3429"
+          },
+          {
+            "name": "Indicative Order Gap",
+            "displayFolder": "Inventory",
+            "expression": "VAR d=[Decision Date] RETURN IF(NOT ISBLANK(d),CALCULATE(SUM('Decision'[indicative_order_gap]),KEEPFILTERS('Date'[Date]=d),KEEPFILTERS('Decision'[scenario]=\"baseline\")))",
+            "formatString": "#,0",
+            "lineageTag": "f4e5d2e8-04c3-467a-a283-6b106881513b"
+          },
+          {
+            "name": "Lead Time Risk Series",
+            "displayFolder": "Inventory",
+            "expression": "VAR d=[Decision Date] RETURN IF(NOT ISBLANK(d),CALCULATE(SUM('Decision'[lead_time_risk]),KEEPFILTERS('Date'[Date]=d),KEEPFILTERS('Decision'[scenario]=\"baseline\")))",
+            "formatString": "#,0",
+            "lineageTag": "0eaa98e2-9efe-4d11-a91d-22221b606506"
+          },
+          {
+            "name": "Below Target Series",
+            "displayFolder": "Inventory",
+            "expression": "VAR d=[Decision Date] RETURN IF(NOT ISBLANK(d),CALCULATE(COUNTROWS('Decision'),KEEPFILTERS('Date'[Date]=d),KEEPFILTERS('Decision'[scenario]=\"baseline\"),KEEPFILTERS('Decision'[indicative_order_gap]>0)))",
+            "formatString": "#,0",
+            "lineageTag": "b5c23695-e80c-424b-857c-416b9a3a4049"
+          },
+          {
+            "name": "Decision Series",
+            "displayFolder": "Inventory",
+            "expression": "VAR d=[Decision Date] RETURN IF(NOT ISBLANK(d),CALCULATE(COUNTROWS('Decision'),KEEPFILTERS('Date'[Date]=d),KEEPFILTERS('Decision'[scenario]=\"baseline\")))",
+            "formatString": "#,0",
+            "lineageTag": "7f76612d-6e3d-43f2-a832-b81888863cfb"
+          },
+          {
+            "name": "Days of Supply Proxy",
+            "description": "Ratio of aggregate stock to aggregate daily forecast, not average individual days of supply.",
+            "displayFolder": "Inventory",
+            "expression": "DIVIDE([Closing On Hand], DIVIDE([Decision Forecast 30D],30))",
+            "formatString": "#,0.00",
+            "lineageTag": "42e2cf1b-9d7d-49a8-83e2-e9a72bda1024"
+          },
+          {
+            "name": "Protection Tests",
+            "displayFolder": "Inventory",
+            "expression": "IF([Selected Scenario]=\"baseline\",COUNTROWS('Protection'))",
+            "formatString": "#,0",
+            "lineageTag": "fd4dc4c0-e7b6-4d72-bbe5-b238b8db578e"
+          },
+          {
+            "name": "Empirical Protection",
+            "displayFolder": "Inventory",
+            "expression": "IF([Selected Scenario]=\"baseline\",DIVIDE(SUM('Protection'[protected]),[Protection Tests]))",
+            "formatString": "0.00%;-0.00%;0.00%",
+            "lineageTag": "058cf308-11fa-43a6-8584-f47a2e2527b5"
+          },
+          {
+            "name": "Protection Target",
+            "displayFolder": "Inventory",
+            "expression": "IF([Selected Scenario]=\"baseline\",0.95)",
+            "formatString": "0.00%;-0.00%;0.00%",
+            "lineageTag": "50ac3c6f-bb5c-4c24-a127-df35cecd1f8f"
+          },
+          {
+            "name": "Decision Scope Label",
+            "displayFolder": "Inventory",
+            "expression": "SWITCH([Selected Scenario],\"baseline\",\"Baseline only | indicative gaps, not orders\",\"stress\",\"Stress: no validated replenishment policy; figures withheld\",\"Select exactly one scenario\")",
+            "lineageTag": "550378bd-6241-4a3c-a05a-e5521ee8dba9"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Metrics",
+            "mode": "import",
+            "source": {
+              "expression": "#table(type table [Placeholder=Int64.Type], {{1}})",
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

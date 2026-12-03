@@ -1,0 +1,48 @@
+// Run each EVALUATE statement separately in Power BI Desktop DAX Query View after Refresh.
+// Expected values are listed in README.md and validation_reference.json.
+EVALUATE
+ROW ( "Rows", [Historical Rows], "Demand", [Demand Units], "Sales", [Sales Units], "Lost", [Lost Units], "Stockouts", [Stockout Rows], "Ending stock", [Ending Stock], "Snapshot", [Ending Stock Date] )
+
+// Test stock across all dates in a month: February must return the last day's stock only.
+EVALUATE
+CALCULATETABLE ( ROW ( "Feb ending stock", [Ending Stock], "As of", [Ending Stock Date] ), TREATAS ( { "2024-02" }, 'Date'[Year Month] ) )
+
+// No historical stock for future-only period (must be BLANK).
+EVALUATE
+CALCULATETABLE ( ROW ( "Future stock", [Ending Stock] ), TREATAS ( { "2024-04" }, 'Date'[Year Month] ) )
+
+// No scenario selection: baseline only (6000 rows, not 12000).
+EVALUATE ROW ( "Scenario", [Scenario Label], "Rows", [Forecast Rows], "Demand", [Forecast Demand], "Interval rows", [Forecast Interval Rows] )
+
+// Scenario choices, each evaluated independently.
+EVALUATE
+SUMMARIZECOLUMNS ( 'Scenario'[Scenario], "Rows", [Forecast Rows], "Demand", [Forecast Demand], "Interval rows", [Forecast Interval Rows], "Inventory gap", [Indicative Order Gap], "Protection", [Empirical Protection] )
+
+// Explicit ambiguous selection must not aggregate scenarios. Expect blank, or baseline if all-values selection is normalized to no filter.
+EVALUATE
+CALCULATETABLE ( ROW ( "Scenario", [Scenario Label], "Forecast rows", [Forecast Rows], "Demand", [Forecast Demand] ), TREATAS ( { "baseline", "stress" }, 'Scenario'[Scenario] ) )
+
+// Stress event rows have no interval bounds and no order policy.
+EVALUATE
+CALCULATETABLE ( ROW ( "Stress event rows", [Forecast Rows], "Interval rows", [Forecast Interval Rows], "Order gap", [Indicative Order Gap] ), TREATAS ( { "stress" }, 'Scenario'[Scenario] ), DATESBETWEEN ( 'Date'[Date], DATE (2024,5,1), DATE(2024,5,7) ) )
+
+// Every model is evaluated separately; no averaged WAPE percentages.
+EVALUATE
+SUMMARIZECOLUMNS ( 'Backtest'[model], "n", [Backtest Rows], "Actual", [Backtest Actual], "Abs error", [Absolute Error Units], "WAPE", [WAPE], "MAE", [MAE], "RMSE", [RMSE], "Bias", [Bias], "R2", [R Squared] )
+ORDER BY [WAPE]
+
+// Selected default Poisson model. Actual=674687, WAPE≈0.186896429, ordinary coverage≈0.880963855.
+EVALUATE
+ROW ( "Actual", [Backtest Actual], "Abs error", [Absolute Error Units], "WAPE", [WAPE], "Coverage", [Empirical Interval Coverage], "Interval rows", [Interval Evaluated Rows] )
+
+// Verify weighted rollup by category, not average of category WAPEs.
+EVALUATE
+SUMMARIZECOLUMNS ( 'Product'[Category], "Actual", [Backtest Actual], "Abs error", [Absolute Error Units], "WAPE", [WAPE] )
+
+// Baseline inventory: snapshot only. Gap=13534, 98 below target, 9 lead time risk, coverage=.86.
+EVALUATE
+ROW ( "Closing stock", [Closing On Hand], "Gap", [Indicative Order Gap], "Below target", [Below Target Series], "Lead risk", [Lead Time Risk Series], "Tests", [Protection Tests], "Protection", [Empirical Protection] )
+
+// Category protection coverage: 78%, 88.6%, 80.6%, 96.8%.
+EVALUATE
+SUMMARIZECOLUMNS ( 'Product'[Category], "Tests", [Protection Tests], "Protection", [Empirical Protection] )

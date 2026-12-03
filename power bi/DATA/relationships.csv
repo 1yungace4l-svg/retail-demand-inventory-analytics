@@ -1,0 +1,16 @@
+name,fromTable,fromColumn,fromCardinality,toTable,toColumn,toCardinality,crossFilteringBehavior,isActive
+Historical_Date,Historical,Date,many,Date,Date,one,oneDirection,True
+Historical_Store,Historical,Store ID,many,Store,Store ID,one,oneDirection,True
+Historical_Product,Historical,Product ID,many,Product,Product ID,one,oneDirection,True
+Forecast_Date,Forecast,Date,many,Date,Date,one,oneDirection,True
+Forecast_Store,Forecast,Store ID,many,Store,Store ID,one,oneDirection,True
+Forecast_Product,Forecast,Product ID,many,Product,Product ID,one,oneDirection,True
+Backtest_Date,Backtest,Date,many,Date,Date,one,oneDirection,True
+Backtest_Store,Backtest,Store ID,many,Store,Store ID,one,oneDirection,True
+Backtest_Product,Backtest,Product ID,many,Product,Product ID,one,oneDirection,True
+Decision_Date,Decision,Snapshot Date,many,Date,Date,one,oneDirection,True
+Decision_Store,Decision,Store ID,many,Store,Store ID,one,oneDirection,True
+Decision_Product,Decision,Product ID,many,Product,Product ID,one,oneDirection,True
+Protection_Date,Protection,origin,many,Date,Date,one,oneDirection,True
+Protection_Store,Protection,Store ID,many,Store,Store ID,one,oneDirection,True
+Protection_Product,Protection,Product ID,many,Product,Product ID,one,oneDirection,True

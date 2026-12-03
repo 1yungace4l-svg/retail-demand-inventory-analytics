@@ -1,0 +1,35 @@
+{
+  "source_sha256": "f51a78fb9945b7d348ce0fd633cc5e504ac6ba5778cf314c3d5c24a6b87cb4e3",
+  "raw_reconciliation": {
+    "rows": 82100,
+    "dates": 821,
+    "start": "2022-01-01",
+    "end": "2024-03-31",
+    "Demand": 2754670,
+    "Units Sold": 2717325,
+    "Lost Demand": 37345,
+    "Stockout Flag": 525,
+    "Inventory Level": 20918822,
+    "Promotion": 3500,
+    "Epidemic": 9100
+  },
+  "quality_checks": "PASS (Pandas independent reference)",
+  "forecast_baseline_rows": 82100,
+  "baseline_demand": 2754670,
+  "baseline_sales": 2717325,
+  "missing_rows": 0,
+  "date_gap_flags": 0,
+  "history_ready_30d_rows": 79100,
+  "warmup_rows": 3000,
+  "mysql_native_execution": "NOT RUN",
+  "portable_sql_semantics_test": {
+    "engine": "SQLite, adapted date functions, decimal casts and sample standard deviation; not native MySQL",
+    "baseline_full_row_column_parity": "PASS",
+    "quality_checks": "PASS",
+    "reconciliation": "PASS",
+    "all_kpi_scopes_and_ranks": "PASS",
+    "daily_weekly_monthly_growth": "PASS",
+    "monthly_product_ranks": "PASS",
+    "single_missing_day_and_duplicate_mutations": "PASS"
+  }
+}

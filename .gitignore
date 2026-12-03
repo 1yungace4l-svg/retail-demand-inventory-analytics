@@ -1,0 +1,47 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Power BI
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+**/.pbi/editorSettings.json
+*.pbix
+*.pbit
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Temporary files
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
+~$*
+
+# Archives and backups
+*.zip
+archive/
+backups/
+private/
+
+# Generated models
+*.joblib
+*.pkl
+
+# Editors
+.vscode/
+.idea/
