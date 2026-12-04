@@ -1,17 +1,16 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ce40dec058ee5e8198a7",
   "position": {
     "x": 331,
     "y": 192,
     "z": 270,
-    "width": 303,
     "height": 96,
+    "width": 303,
     "tabOrder": 270
   },
   "visual": {
     "visualType": "card",
-    "drillFilterOtherVisuals": true,
     "query": {
       "queryState": {
         "Values": {
@@ -28,8 +27,8 @@
                 }
               },
               "queryRef": "Metrics.Understocked Campaign Lost Units",
-              "active": true,
-              "nativeQueryRef": "Understocked Campaign Lost Units"
+              "nativeQueryRef": "Understocked Campaign Lost Units",
+              "active": true
             }
           ]
         }
@@ -182,6 +181,25 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "3e0ffd348f809952589b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Metrics"
+              }
+            },
+            "Property": "Understocked Campaign Lost Units"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

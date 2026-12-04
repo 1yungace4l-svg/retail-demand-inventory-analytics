@@ -1,17 +1,16 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "5ed271b672925eeb9319",
   "position": {
     "x": 16,
     "y": 612,
     "z": 310,
-    "width": 1248,
     "height": 172,
+    "width": 1248,
     "tabOrder": 310
   },
   "visual": {
     "visualType": "textbox",
-    "drillFilterOtherVisuals": true,
     "objects": {
       "general": [
         {
@@ -20,12 +19,54 @@
               {
                 "textRuns": [
                   {
-                    "value": "Campaign interpretation\nUnderstocked means demand was not fully served, not that the promotion failed to create demand.\n\nModel: historical actuals  |  Scenario: historical  |  Forecast origin: N/A  |  Horizon: observed events\nUncertainty: descriptive comparison  |  Inventory: lost demand is not a purchase-order quantity.",
+                    "value": "Campaign interpretation",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "12pt",
-                      "fontWeight": "normal",
-                      "color": "#243B53"
+                      "color": "#243b53"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Understocked means demand was not fully served, not that the promotion failed to create demand.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12pt",
+                      "color": "#243b53"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Model: historical actuals  |  Scenario: historical  |  Forecast origin: N/A  |  Horizon: observed events",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12pt",
+                      "color": "#243b53"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Uncertainty: descriptive comparison  |  Inventory: lost demand is not a purchase-order quantity.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12pt",
+                      "color": "#243b53"
                     }
                   }
                 ]
@@ -91,6 +132,7 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

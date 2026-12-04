@@ -1,17 +1,16 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "48b81702b2d756d8be0d",
   "position": {
     "x": 961,
     "y": 192,
     "z": 260,
-    "width": 303,
     "height": 96,
+    "width": 303,
     "tabOrder": 260
   },
   "visual": {
     "visualType": "card",
-    "drillFilterOtherVisuals": true,
     "query": {
       "queryState": {
         "Values": {
@@ -28,8 +27,8 @@
                 }
               },
               "queryRef": "Metrics.Promotional Lost Units",
-              "active": true,
-              "nativeQueryRef": "Promotional Lost Units"
+              "nativeQueryRef": "Promotional Lost Units",
+              "active": true
             }
           ]
         }
@@ -182,6 +181,25 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ce1167968a111604a50a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Metrics"
+              }
+            },
+            "Property": "Promotional Lost Units"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }
