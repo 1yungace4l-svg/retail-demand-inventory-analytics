@@ -1,0 +1,5 @@
+lead_days,review_days,nominal_quantile,n,empirical_protection,indicative_order_gap
+2,7,0.95,2100,0.8923809523809524,6038.0
+2,7,0.99,2100,0.9604761904761905,6898.0
+5,7,0.95,2000,0.86,13534.0
+5,7,0.99,2000,0.966,15115.0

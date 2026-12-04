@@ -1,0 +1,501 @@
+Campaign Name,Store ID,Product ID,Demand,Lost,Stockout_Days,Lost_Share
+Mega Sale,Store_1,Prod_3,1171,578,3,0.4935952177625961
+Black Friday,Store_1,Prod_3,1191,565,4,0.47439126784214947
+Mega Sale,Store_1,Prod_2,1166,555,3,0.47598627787307035
+Black Friday,Store_5,Prod_3,1298,475,4,0.3659476117103236
+Black Friday,Store_5,Prod_6,1204,414,3,0.3438538205980066
+Mega Sale,Store_5,Prod_6,1057,410,3,0.38789025543992434
+Black Friday,Store_2,Prod_6,1003,409,3,0.4077766699900299
+Mega Sale,Store_5,Prod_2,1207,387,3,0.32062966031483014
+Mega Sale,Store_1,Prod_11,1161,382,4,0.3290267011197244
+Black Friday,Store_1,Prod_4,991,382,4,0.3854692230070636
+Black Friday,Store_1,Prod_13,847,378,4,0.4462809917355372
+Black Friday,Store_4,Prod_2,1026,366,3,0.3567251461988304
+Black Friday,Store_1,Prod_11,1179,365,3,0.3095843935538592
+Mega Sale,Store_5,Prod_12,750,363,4,0.484
+Black Friday,Store_1,Prod_6,1170,362,3,0.3094017094017094
+Black Friday,Store_5,Prod_11,1220,352,3,0.28852459016393445
+Mega Sale,Store_2,Prod_2,978,336,2,0.34355828220858897
+Mega Sale,Store_1,Prod_14,946,335,4,0.35412262156448204
+Mega Sale,Store_5,Prod_3,1111,333,3,0.29972997299729975
+Black Friday,Store_5,Prod_4,930,333,3,0.3580645161290323
+Mega Sale,Store_5,Prod_11,1158,331,2,0.2858376511226252
+Black Friday,Store_5,Prod_19,1080,324,3,0.3
+Mega Sale,Store_1,Prod_4,899,320,2,0.3559510567296997
+Black Friday,Store_1,Prod_10,1087,319,3,0.2934682612695492
+Black Friday,Store_3,Prod_10,951,319,3,0.33543638275499477
+Black Friday,Store_5,Prod_15,1073,317,3,0.2954333643988816
+Black Friday,Store_3,Prod_11,1048,312,3,0.29770992366412213
+Black Friday,Store_5,Prod_8,1186,311,3,0.2622259696458685
+Mega Sale,Store_4,Prod_3,909,310,4,0.341034103410341
+Mega Sale,Store_1,Prod_13,895,305,3,0.3407821229050279
+Mega Sale,Store_2,Prod_8,850,300,3,0.35294117647058826
+Black Friday,Store_4,Prod_14,691,295,4,0.426917510853835
+Mega Sale,Store_3,Prod_2,1122,290,3,0.25846702317290554
+Mega Sale,Store_2,Prod_1,573,290,3,0.506108202443281
+Black Friday,Store_1,Prod_2,1307,290,2,0.22188217291507267
+Mega Sale,Store_2,Prod_4,744,290,3,0.3897849462365591
+Mega Sale,Store_4,Prod_2,888,283,3,0.3186936936936937
+Black Friday,Store_5,Prod_9,991,282,3,0.28456104944500504
+Black Friday,Store_1,Prod_17,955,282,3,0.29528795811518327
+Mega Sale,Store_1,Prod_6,1085,273,2,0.25161290322580643
+Mega Sale,Store_5,Prod_10,1055,271,3,0.25687203791469193
+Mega Sale,Store_5,Prod_8,1079,267,2,0.247451343836886
+Black Friday,Store_2,Prod_9,865,262,3,0.30289017341040464
+Mega Sale,Store_1,Prod_15,901,261,2,0.28967813540510545
+Mega Sale,Store_1,Prod_8,1058,260,2,0.24574669187145556
+Black Friday,Store_3,Prod_20,923,254,3,0.27518959913326113
+Black Friday,Store_1,Prod_15,920,253,3,0.275
+Black Friday,Store_5,Prod_5,718,253,3,0.35236768802228413
+Black Friday,Store_1,Prod_1,728,250,3,0.3434065934065934
+Black Friday,Store_1,Prod_7,921,250,3,0.2714440825190011
+Black Friday,Store_2,Prod_14,776,248,3,0.31958762886597936
+Mega Sale,Store_2,Prod_20,772,244,3,0.3160621761658031
+Black Friday,Store_3,Prod_19,929,244,3,0.26264800861141013
+Black Friday,Store_1,Prod_8,1096,240,3,0.21897810218978103
+Mega Sale,Store_3,Prod_15,824,240,2,0.2912621359223301
+Mega Sale,Store_3,Prod_10,925,240,3,0.2594594594594595
+Black Friday,Store_3,Prod_12,658,240,3,0.364741641337386
+Black Friday,Store_5,Prod_13,981,238,2,0.24260958205912334
+Mega Sale,Store_5,Prod_1,724,238,4,0.3287292817679558
+Black Friday,Store_3,Prod_5,548,235,4,0.42883211678832117
+Mega Sale,Store_4,Prod_11,834,234,2,0.2805755395683453
+Black Friday,Store_4,Prod_17,671,233,3,0.3472429210134128
+Mega Sale,Store_1,Prod_1,682,225,3,0.32991202346041054
+Mega Sale,Store_4,Prod_10,785,225,2,0.28662420382165604
+Mega Sale,Store_2,Prod_12,525,223,3,0.4247619047619048
+Mega Sale,Store_4,Prod_4,664,221,3,0.3328313253012048
+Black Friday,Store_5,Prod_18,672,220,3,0.3273809523809524
+Black Friday,Store_1,Prod_20,951,219,2,0.2302839116719243
+Black Friday,Store_4,Prod_7,676,217,3,0.3210059171597633
+Mega Sale,Store_2,Prod_9,724,214,2,0.2955801104972376
+Black Friday,Store_4,Prod_8,885,213,3,0.24067796610169492
+Mega Sale,Store_1,Prod_10,947,212,2,0.2238648363252376
+Black Friday,Store_2,Prod_3,1037,212,2,0.20443587270973965
+Mega Sale,Store_5,Prod_9,935,211,2,0.22566844919786097
+Black Friday,Store_4,Prod_15,725,210,4,0.2896551724137931
+Black Friday,Store_3,Prod_1,732,210,2,0.28688524590163933
+Black Friday,Store_1,Prod_9,1056,209,2,0.19791666666666666
+Mega Sale,Store_2,Prod_5,539,208,3,0.38589981447124305
+Mega Sale,Store_4,Prod_19,770,207,3,0.2688311688311688
+Black Friday,Store_1,Prod_16,576,206,3,0.3576388888888889
+Mega Sale,Store_5,Prod_20,938,204,2,0.21748400852878466
+Mega Sale,Store_4,Prod_17,666,204,3,0.3063063063063063
+Black Friday,Store_4,Prod_9,780,202,3,0.258974358974359
+Mega Sale,Store_3,Prod_5,565,200,3,0.35398230088495575
+Mega Sale,Store_3,Prod_8,940,198,2,0.21063829787234042
+Black Friday,Store_3,Prod_17,775,193,2,0.24903225806451612
+Black Friday,Store_3,Prod_6,1147,191,2,0.16652136006974716
+Mega Sale,Store_3,Prod_7,684,186,2,0.2719298245614035
+Black Friday,Store_5,Prod_16,628,183,3,0.2914012738853503
+Black Friday,Store_4,Prod_5,533,180,3,0.33771106941838647
+Black Friday,Store_2,Prod_20,745,179,3,0.24026845637583893
+Black Friday,Store_3,Prod_2,1084,177,3,0.16328413284132842
+Mega Sale,Store_3,Prod_9,913,175,2,0.19167579408543264
+Black Friday,Store_3,Prod_4,826,173,2,0.20944309927360774
+Mega Sale,Store_1,Prod_20,906,170,1,0.18763796909492272
+Black Friday,Store_3,Prod_7,743,167,2,0.22476446837146702
+Black Friday,Store_2,Prod_10,887,166,2,0.1871476888387824
+Mega Sale,Store_1,Prod_17,850,163,2,0.19176470588235295
+Black Friday,Store_4,Prod_19,771,160,2,0.20752269779507135
+Mega Sale,Store_2,Prod_15,725,158,2,0.21793103448275863
+Black Friday,Store_2,Prod_1,588,156,3,0.2653061224489796
+Black Friday,Store_4,Prod_10,762,156,2,0.2047244094488189
+Black Friday,Store_4,Prod_1,539,154,3,0.2857142857142857
+Black Friday,Store_5,Prod_17,857,151,2,0.176196032672112
+Black Friday,Store_2,Prod_17,716,150,3,0.20949720670391062
+Mega Sale,Store_2,Prod_19,742,146,2,0.1967654986522911
+Mega Sale,Store_2,Prod_6,961,146,1,0.15192507804370448
+Black Friday,Store_2,Prod_16,460,145,3,0.31521739130434784
+Mega Sale,Store_2,Prod_3,954,145,1,0.1519916142557652
+Mega Sale,Store_5,Prod_4,858,143,1,0.16666666666666666
+Black Friday,Store_5,Prod_1,756,142,2,0.18783068783068782
+Black Friday,Store_2,Prod_18,515,142,2,0.2757281553398058
+Mega Sale,Store_1,Prod_9,973,141,2,0.144912641315519
+Mega Sale,Store_3,Prod_1,664,140,2,0.21084337349397592
+Mega Sale,Store_4,Prod_13,663,139,2,0.2096530920060332
+Black Friday,Store_1,Prod_18,612,135,2,0.22058823529411764
+Black Friday,Store_2,Prod_15,797,135,2,0.16938519447929737
+Black Friday,Store_4,Prod_11,896,135,2,0.15066964285714285
+Mega Sale,Store_2,Prod_14,715,135,2,0.1888111888111888
+Mega Sale,Store_1,Prod_12,705,134,2,0.1900709219858156
+Mega Sale,Store_4,Prod_15,730,133,2,0.1821917808219178
+Black Friday,Store_3,Prod_3,1151,132,1,0.11468288444830582
+Black Friday,Store_5,Prod_2,1340,130,1,0.09701492537313433
+Black Friday,Store_2,Prod_7,716,126,2,0.17597765363128492
+Black Friday,Store_4,Prod_6,991,122,2,0.1231079717457114
+Mega Sale,Store_4,Prod_18,458,122,2,0.2663755458515284
+Black Friday,Store_4,Prod_4,670,118,2,0.1761194029850746
+Black Friday,Store_4,Prod_18,450,116,3,0.2577777777777778
+Mega Sale,Store_4,Prod_7,628,115,3,0.18312101910828024
+Black Friday,Store_4,Prod_16,437,111,3,0.2540045766590389
+Mega Sale,Store_4,Prod_1,506,108,2,0.2134387351778656
+Mega Sale,Store_5,Prod_5,617,106,2,0.17179902755267423
+Black Friday,Store_4,Prod_12,607,104,2,0.171334431630972
+Black Friday,Store_3,Prod_8,1085,104,1,0.09585253456221199
+Mega Sale,Store_5,Prod_18,539,103,2,0.19109461966604824
+Mega Sale,Store_2,Prod_7,578,103,2,0.1782006920415225
+Black Friday,Store_2,Prod_19,845,102,2,0.12071005917159763
+Black Friday,Store_2,Prod_2,1045,102,1,0.09760765550239234
+Mega Sale,Store_5,Prod_7,773,100,1,0.129366106080207
+Black Friday,Store_4,Prod_20,714,100,2,0.1400560224089636
+Black Friday,Store_1,Prod_12,676,98,2,0.14497041420118342
+Mega Sale,Store_3,Prod_11,896,97,3,0.10825892857142858
+Black Friday,Store_1,Prod_5,640,95,2,0.1484375
+Black Friday,Store_3,Prod_16,486,88,2,0.18106995884773663
+Mega Sale,Store_1,Prod_18,532,83,1,0.15601503759398497
+Mega Sale,Store_1,Prod_19,870,81,1,0.09310344827586207
+Mega Sale,Store_4,Prod_8,762,81,1,0.1062992125984252
+Mega Sale,Store_1,Prod_7,780,80,1,0.10256410256410256
+Mega Sale,Store_5,Prod_14,897,79,1,0.08807134894091416
+Mega Sale,Store_3,Prod_17,713,75,1,0.10518934081346423
+Black Friday,Store_2,Prod_11,939,70,1,0.07454739084132056
+Mega Sale,Store_5,Prod_15,981,68,1,0.06931702344546381
+Mega Sale,Store_3,Prod_13,652,67,1,0.10276073619631902
+Black Friday,Store_1,Prod_19,993,67,1,0.06747230614300101
+Mega Sale,Store_2,Prod_16,439,67,2,0.15261958997722094
+Black Friday,Store_3,Prod_15,891,66,1,0.07407407407407407
+Mega Sale,Store_3,Prod_14,812,65,1,0.08004926108374384
+Mega Sale,Store_3,Prod_16,378,65,2,0.17195767195767195
+Black Friday,Store_4,Prod_3,897,64,1,0.0713489409141583
+Black Friday,Store_3,Prod_18,586,62,2,0.10580204778156997
+Black Friday,Store_3,Prod_13,685,61,2,0.08905109489051095
+Mega Sale,Store_4,Prod_20,627,53,1,0.08452950558213716
+Mega Sale,Store_5,Prod_19,920,50,1,0.05434782608695652
+Mega Sale,Store_5,Prod_16,524,50,1,0.09541984732824428
+Mega Sale,Store_5,Prod_13,903,49,2,0.05426356589147287
+Mega Sale,Store_1,Prod_5,615,47,1,0.07642276422764227
+Mega Sale,Store_3,Prod_4,822,46,1,0.05596107055961071
+Mega Sale,Store_1,Prod_16,508,46,1,0.09055118110236221
+Mega Sale,Store_4,Prod_9,667,43,1,0.06446776611694154
+Mega Sale,Store_3,Prod_19,817,43,2,0.05263157894736842
+Mega Sale,Store_3,Prod_6,942,43,1,0.045647558386411886
+Black Friday,Store_3,Prod_9,889,41,1,0.04611923509561305
+Black Friday,Store_5,Prod_14,990,39,2,0.03939393939393939
+Mega Sale,Store_2,Prod_10,714,37,1,0.05182072829131653
+Mega Sale,Store_2,Prod_18,441,35,1,0.07936507936507936
+Black Friday,Store_5,Prod_20,1047,32,1,0.030563514804202482
+Black Friday,Store_2,Prod_12,611,25,1,0.04091653027823241
+Black Friday,Store_2,Prod_5,525,24,1,0.045714285714285714
+Black Friday,Store_5,Prod_10,1104,23,1,0.020833333333333332
+Mega Sale,Store_4,Prod_12,519,22,1,0.04238921001926782
+Black Friday,Store_3,Prod_14,838,22,1,0.026252983293556086
+Mega Sale,Store_4,Prod_6,890,20,1,0.02247191011235955
+Mega Sale,Store_2,Prod_13,709,20,1,0.028208744710860368
+Black Friday,Store_5,Prod_12,770,14,1,0.01818181818181818
+Mega Sale,Store_4,Prod_5,458,5,1,0.010917030567685589
+Mega Sale,Store_3,Prod_3,977,4,1,0.0040941658137154556
+Black Friday,Store_4,Prod_13,686,3,1,0.004373177842565598
+Spring Refresh,Store_3,Prod_9,614,0,0,0.0
+Spring Refresh,Store_3,Prod_8,613,0,0,0.0
+Spring Refresh,Store_3,Prod_7,528,0,0,0.0
+Spring Refresh,Store_4,Prod_1,317,0,0,0.0
+Spring Refresh,Store_3,Prod_6,712,0,0,0.0
+Spring Refresh,Store_4,Prod_10,510,0,0,0.0
+Spring Refresh,Store_3,Prod_5,332,0,0,0.0
+Spring Refresh,Store_3,Prod_4,443,0,0,0.0
+Spring Refresh,Store_3,Prod_3,625,0,0,0.0
+Spring Refresh,Store_3,Prod_20,780,0,0,0.0
+Spring Refresh,Store_3,Prod_2,601,0,0,0.0
+Spring Refresh,Store_3,Prod_19,698,0,0,0.0
+Spring Refresh,Store_3,Prod_17,631,0,0,0.0
+Spring Refresh,Store_3,Prod_16,395,0,0,0.0
+Spring Refresh,Store_3,Prod_14,509,0,0,0.0
+Spring Refresh,Store_3,Prod_18,474,0,0,0.0
+Spring Refresh,Store_3,Prod_15,526,0,0,0.0
+Spring Refresh,Store_4,Prod_11,561,0,0,0.0
+Spring Refresh,Store_5,Prod_2,673,0,0,0.0
+Spring Refresh,Store_5,Prod_19,797,0,0,0.0
+Spring Refresh,Store_5,Prod_18,516,0,0,0.0
+Spring Refresh,Store_5,Prod_17,712,0,0,0.0
+Spring Refresh,Store_5,Prod_16,489,0,0,0.0
+Spring Refresh,Store_5,Prod_15,598,0,0,0.0
+Spring Refresh,Store_5,Prod_14,537,0,0,0.0
+Spring Refresh,Store_5,Prod_13,477,0,0,0.0
+Spring Refresh,Store_5,Prod_12,374,0,0,0.0
+Spring Refresh,Store_5,Prod_11,717,0,0,0.0
+Spring Refresh,Store_5,Prod_10,690,0,0,0.0
+Spring Refresh,Store_5,Prod_1,432,0,0,0.0
+Spring Refresh,Store_4,Prod_9,412,0,0,0.0
+Spring Refresh,Store_4,Prod_8,630,0,0,0.0
+Spring Refresh,Store_3,Prod_12,395,0,0,0.0
+Spring Refresh,Store_4,Prod_6,561,0,0,0.0
+Spring Refresh,Store_4,Prod_5,310,0,0,0.0
+Spring Refresh,Store_4,Prod_4,346,0,0,0.0
+Spring Refresh,Store_4,Prod_3,445,0,0,0.0
+Spring Refresh,Store_4,Prod_20,618,0,0,0.0
+Spring Refresh,Store_4,Prod_2,489,0,0,0.0
+Spring Refresh,Store_4,Prod_19,622,0,0,0.0
+Spring Refresh,Store_4,Prod_18,361,0,0,0.0
+Spring Refresh,Store_4,Prod_17,511,0,0,0.0
+Spring Refresh,Store_4,Prod_16,304,0,0,0.0
+Spring Refresh,Store_4,Prod_15,412,0,0,0.0
+Spring Refresh,Store_4,Prod_14,478,0,0,0.0
+Spring Refresh,Store_4,Prod_13,411,0,0,0.0
+Spring Refresh,Store_4,Prod_12,355,0,0,0.0
+Spring Refresh,Store_4,Prod_7,446,0,0,0.0
+Back To School,Store_2,Prod_12,387,0,0,0.0
+Back To School,Store_2,Prod_11,566,0,0,0.0
+Back To School,Store_2,Prod_10,684,0,0,0.0
+Back To School,Store_2,Prod_1,408,0,0,0.0
+Back To School,Store_1,Prod_16,514,0,0,0.0
+Summer Sale,Store_5,Prod_8,1021,0,0,0.0
+Summer Sale,Store_5,Prod_7,657,0,0,0.0
+Summer Sale,Store_5,Prod_6,970,0,0,0.0
+Summer Sale,Store_5,Prod_5,418,0,0,0.0
+Summer Sale,Store_5,Prod_4,559,0,0,0.0
+Summer Sale,Store_5,Prod_3,802,0,0,0.0
+Summer Sale,Store_5,Prod_20,820,0,0,0.0
+Spring Refresh,Store_3,Prod_13,481,0,0,0.0
+Summer Sale,Store_5,Prod_19,929,0,0,0.0
+Summer Sale,Store_5,Prod_18,523,0,0,0.0
+Summer Sale,Store_5,Prod_17,708,0,0,0.0
+Summer Sale,Store_5,Prod_16,456,0,0,0.0
+Summer Sale,Store_5,Prod_15,648,0,0,0.0
+Summer Sale,Store_5,Prod_14,541,0,0,0.0
+Summer Sale,Store_5,Prod_13,542,0,0,0.0
+Summer Sale,Store_5,Prod_12,480,0,0,0.0
+Summer Sale,Store_5,Prod_11,706,0,0,0.0
+Summer Sale,Store_5,Prod_10,808,0,0,0.0
+Summer Sale,Store_5,Prod_1,463,0,0,0.0
+Summer Sale,Store_4,Prod_9,552,0,0,0.0
+Summer Sale,Store_4,Prod_8,654,0,0,0.0
+Summer Sale,Store_5,Prod_2,824,0,0,0.0
+Back To School,Store_3,Prod_19,831,0,0,0.0
+Back To School,Store_3,Prod_18,453,0,0,0.0
+Back To School,Store_3,Prod_17,734,0,0,0.0
+Back To School,Store_3,Prod_16,413,0,0,0.0
+Back To School,Store_3,Prod_15,551,0,0,0.0
+Back To School,Store_3,Prod_14,570,0,0,0.0
+Back To School,Store_3,Prod_13,466,0,0,0.0
+Back To School,Store_3,Prod_12,480,0,0,0.0
+Back To School,Store_3,Prod_11,697,0,0,0.0
+Back To School,Store_3,Prod_10,780,0,0,0.0
+Back To School,Store_3,Prod_1,433,0,0,0.0
+Back To School,Store_2,Prod_9,639,0,0,0.0
+Back To School,Store_2,Prod_13,506,0,0,0.0
+Back To School,Store_2,Prod_7,596,0,0,0.0
+Back To School,Store_2,Prod_6,795,0,0,0.0
+Back To School,Store_2,Prod_5,374,0,0,0.0
+Back To School,Store_2,Prod_4,467,0,0,0.0
+Back To School,Store_2,Prod_3,587,0,0,0.0
+Back To School,Store_2,Prod_20,615,0,0,0.0
+Back To School,Store_2,Prod_2,697,0,0,0.0
+Back To School,Store_2,Prod_19,703,0,0,0.0
+Back To School,Store_2,Prod_18,422,0,0,0.0
+Back To School,Store_2,Prod_17,624,0,0,0.0
+Back To School,Store_1,Prod_15,643,0,0,0.0
+Back To School,Store_2,Prod_15,480,0,0,0.0
+Back To School,Store_2,Prod_14,542,0,0,0.0
+Back To School,Store_2,Prod_8,734,0,0,0.0
+Summer Sale,Store_1,Prod_7,610,0,0,0.0
+Summer Sale,Store_1,Prod_6,959,0,0,0.0
+Summer Sale,Store_1,Prod_5,429,0,0,0.0
+Summer Sale,Store_1,Prod_4,487,0,0,0.0
+Summer Sale,Store_1,Prod_3,712,0,0,0.0
+Summer Sale,Store_1,Prod_20,816,0,0,0.0
+Summer Sale,Store_1,Prod_2,794,0,0,0.0
+Summer Sale,Store_1,Prod_19,770,0,0,0.0
+Summer Sale,Store_1,Prod_18,509,0,0,0.0
+Summer Sale,Store_1,Prod_17,675,0,0,0.0
+Summer Sale,Store_1,Prod_16,425,0,0,0.0
+Summer Sale,Store_1,Prod_15,555,0,0,0.0
+Summer Sale,Store_4,Prod_7,532,0,0,0.0
+Summer Sale,Store_1,Prod_13,505,0,0,0.0
+Summer Sale,Store_1,Prod_12,430,0,0,0.0
+Summer Sale,Store_1,Prod_11,714,0,0,0.0
+Summer Sale,Store_1,Prod_10,764,0,0,0.0
+Summer Sale,Store_1,Prod_1,492,0,0,0.0
+Spring Refresh,Store_5,Prod_9,675,0,0,0.0
+Spring Refresh,Store_5,Prod_8,786,0,0,0.0
+Spring Refresh,Store_5,Prod_7,566,0,0,0.0
+Spring Refresh,Store_5,Prod_6,741,0,0,0.0
+Spring Refresh,Store_5,Prod_5,366,0,0,0.0
+Spring Refresh,Store_5,Prod_4,522,0,0,0.0
+Spring Refresh,Store_5,Prod_3,679,0,0,0.0
+Spring Refresh,Store_5,Prod_20,821,0,0,0.0
+Summer Sale,Store_1,Prod_14,553,0,0,0.0
+Summer Sale,Store_4,Prod_6,703,0,0,0.0
+Back To School,Store_1,Prod_13,630,0,0,0.0
+Summer Sale,Store_4,Prod_4,476,0,0,0.0
+Summer Sale,Store_4,Prod_3,573,0,0,0.0
+Summer Sale,Store_4,Prod_20,644,0,0,0.0
+Summer Sale,Store_4,Prod_2,572,0,0,0.0
+Summer Sale,Store_4,Prod_19,599,0,0,0.0
+Summer Sale,Store_4,Prod_18,420,0,0,0.0
+Summer Sale,Store_4,Prod_17,560,0,0,0.0
+Summer Sale,Store_2,Prod_5,332,0,0,0.0
+Summer Sale,Store_2,Prod_4,514,0,0,0.0
+Summer Sale,Store_2,Prod_3,578,0,0,0.0
+Summer Sale,Store_1,Prod_8,856,0,0,0.0
+Summer Sale,Store_2,Prod_2,594,0,0,0.0
+Summer Sale,Store_2,Prod_19,667,0,0,0.0
+Summer Sale,Store_2,Prod_18,376,0,0,0.0
+Summer Sale,Store_2,Prod_17,549,0,0,0.0
+Summer Sale,Store_2,Prod_16,336,0,0,0.0
+Summer Sale,Store_2,Prod_15,492,0,0,0.0
+Summer Sale,Store_2,Prod_14,448,0,0,0.0
+Summer Sale,Store_2,Prod_13,402,0,0,0.0
+Summer Sale,Store_2,Prod_12,379,0,0,0.0
+Summer Sale,Store_2,Prod_11,606,0,0,0.0
+Summer Sale,Store_2,Prod_10,698,0,0,0.0
+Summer Sale,Store_2,Prod_1,401,0,0,0.0
+Summer Sale,Store_1,Prod_9,831,0,0,0.0
+Summer Sale,Store_2,Prod_20,625,0,0,0.0
+Back To School,Store_3,Prod_6,838,0,0,0.0
+Back To School,Store_3,Prod_5,351,0,0,0.0
+Back To School,Store_3,Prod_4,523,0,0,0.0
+Back To School,Store_3,Prod_3,698,0,0,0.0
+Back To School,Store_3,Prod_20,751,0,0,0.0
+Back To School,Store_1,Prod_14,625,0,0,0.0
+Summer Sale,Store_4,Prod_15,463,0,0,0.0
+Summer Sale,Store_4,Prod_14,418,0,0,0.0
+Mega Sale,Store_3,Prod_18,519,0,0,0.0
+Summer Sale,Store_4,Prod_12,338,0,0,0.0
+Summer Sale,Store_4,Prod_11,552,0,0,0.0
+Summer Sale,Store_4,Prod_10,645,0,0,0.0
+Summer Sale,Store_4,Prod_1,359,0,0,0.0
+Summer Sale,Store_3,Prod_9,709,0,0,0.0
+Summer Sale,Store_3,Prod_8,815,0,0,0.0
+Summer Sale,Store_3,Prod_7,547,0,0,0.0
+Summer Sale,Store_3,Prod_6,839,0,0,0.0
+Summer Sale,Store_3,Prod_5,317,0,0,0.0
+Summer Sale,Store_4,Prod_13,398,0,0,0.0
+Back To School,Store_4,Prod_6,735,0,0,0.0
+Back To School,Store_4,Prod_5,315,0,0,0.0
+Back To School,Store_4,Prod_4,451,0,0,0.0
+Back To School,Store_4,Prod_3,573,0,0,0.0
+Back To School,Store_4,Prod_20,604,0,0,0.0
+Back To School,Store_4,Prod_2,684,0,0,0.0
+Back To School,Store_4,Prod_19,684,0,0,0.0
+Back To School,Store_4,Prod_18,416,0,0,0.0
+Back To School,Store_4,Prod_17,530,0,0,0.0
+Back To School,Store_3,Prod_7,604,0,0,0.0
+Back To School,Store_4,Prod_15,515,0,0,0.0
+Back To School,Store_4,Prod_14,431,0,0,0.0
+Back To School,Store_4,Prod_13,413,0,0,0.0
+Back To School,Store_4,Prod_12,337,0,0,0.0
+Back To School,Store_4,Prod_11,566,0,0,0.0
+Back To School,Store_4,Prod_10,681,0,0,0.0
+Back To School,Store_4,Prod_1,372,0,0,0.0
+Back To School,Store_3,Prod_9,764,0,0,0.0
+Back To School,Store_3,Prod_8,973,0,0,0.0
+Back To School,Store_4,Prod_16,356,0,0,0.0
+Back To School,Store_1,Prod_10,840,0,0,0.0
+Back To School,Store_1,Prod_1,487,0,0,0.0
+Summer Sale,Store_5,Prod_9,785,0,0,0.0
+Back To School,Store_2,Prod_16,341,0,0,0.0
+Summer Sale,Store_4,Prod_16,299,0,0,0.0
+Summer Sale,Store_4,Prod_5,294,0,0,0.0
+Back To School,Store_3,Prod_2,682,0,0,0.0
+Summer Sale,Store_3,Prod_12,399,0,0,0.0
+Summer Sale,Store_3,Prod_4,499,0,0,0.0
+Back To School,Store_1,Prod_8,870,0,0,0.0
+Back To School,Store_1,Prod_7,605,0,0,0.0
+Back To School,Store_1,Prod_6,1011,0,0,0.0
+Back To School,Store_1,Prod_5,414,0,0,0.0
+Back To School,Store_1,Prod_4,567,0,0,0.0
+Back To School,Store_1,Prod_3,747,0,0,0.0
+Back To School,Store_1,Prod_20,799,0,0,0.0
+Back To School,Store_1,Prod_2,836,0,0,0.0
+Back To School,Store_1,Prod_19,826,0,0,0.0
+Back To School,Store_1,Prod_9,819,0,0,0.0
+Summer Sale,Store_3,Prod_3,679,0,0,0.0
+Summer Sale,Store_3,Prod_20,724,0,0,0.0
+Summer Sale,Store_3,Prod_2,741,0,0,0.0
+Summer Sale,Store_3,Prod_19,829,0,0,0.0
+Summer Sale,Store_3,Prod_18,446,0,0,0.0
+Summer Sale,Store_3,Prod_17,709,0,0,0.0
+Summer Sale,Store_3,Prod_16,371,0,0,0.0
+Summer Sale,Store_3,Prod_15,527,0,0,0.0
+Summer Sale,Store_3,Prod_14,543,0,0,0.0
+Back To School,Store_1,Prod_11,770,0,0,0.0
+Back To School,Store_1,Prod_17,744,0,0,0.0
+Summer Sale,Store_3,Prod_11,682,0,0,0.0
+Summer Sale,Store_3,Prod_10,708,0,0,0.0
+Summer Sale,Store_3,Prod_1,384,0,0,0.0
+Summer Sale,Store_2,Prod_9,653,0,0,0.0
+Summer Sale,Store_2,Prod_8,673,0,0,0.0
+Summer Sale,Store_2,Prod_7,549,0,0,0.0
+Summer Sale,Store_2,Prod_6,776,0,0,0.0
+Back To School,Store_1,Prod_12,432,0,0,0.0
+Summer Sale,Store_3,Prod_13,484,0,0,0.0
+Spring Refresh,Store_2,Prod_11,551,0,0,0.0
+Spring Refresh,Store_2,Prod_10,561,0,0,0.0
+Spring Refresh,Store_2,Prod_1,298,0,0,0.0
+Spring Refresh,Store_1,Prod_9,647,0,0,0.0
+Spring Refresh,Store_1,Prod_8,723,0,0,0.0
+Spring Refresh,Store_1,Prod_7,568,0,0,0.0
+Spring Refresh,Store_1,Prod_6,702,0,0,0.0
+Spring Refresh,Store_1,Prod_5,325,0,0,0.0
+Back To School,Store_4,Prod_7,555,0,0,0.0
+Spring Refresh,Store_1,Prod_3,665,0,0,0.0
+Spring Refresh,Store_1,Prod_20,768,0,0,0.0
+Spring Refresh,Store_1,Prod_2,623,0,0,0.0
+Spring Refresh,Store_1,Prod_19,844,0,0,0.0
+Spring Refresh,Store_1,Prod_18,485,0,0,0.0
+Spring Refresh,Store_1,Prod_17,650,0,0,0.0
+Spring Refresh,Store_1,Prod_16,458,0,0,0.0
+Spring Refresh,Store_1,Prod_15,561,0,0,0.0
+Spring Refresh,Store_1,Prod_14,533,0,0,0.0
+Spring Refresh,Store_1,Prod_4,496,0,0,0.0
+Spring Refresh,Store_3,Prod_11,642,0,0,0.0
+Spring Refresh,Store_3,Prod_10,650,0,0,0.0
+Spring Refresh,Store_3,Prod_1,368,0,0,0.0
+Spring Refresh,Store_2,Prod_9,528,0,0,0.0
+Spring Refresh,Store_2,Prod_8,634,0,0,0.0
+Spring Refresh,Store_2,Prod_7,474,0,0,0.0
+Spring Refresh,Store_2,Prod_6,647,0,0,0.0
+Spring Refresh,Store_2,Prod_5,280,0,0,0.0
+Spring Refresh,Store_2,Prod_4,428,0,0,0.0
+Spring Refresh,Store_2,Prod_12,344,0,0,0.0
+Spring Refresh,Store_2,Prod_20,631,0,0,0.0
+Spring Refresh,Store_2,Prod_2,519,0,0,0.0
+Spring Refresh,Store_2,Prod_19,624,0,0,0.0
+Spring Refresh,Store_2,Prod_18,365,0,0,0.0
+Spring Refresh,Store_2,Prod_17,613,0,0,0.0
+Spring Refresh,Store_2,Prod_16,384,0,0,0.0
+Spring Refresh,Store_2,Prod_15,470,0,0,0.0
+Spring Refresh,Store_2,Prod_14,504,0,0,0.0
+Spring Refresh,Store_2,Prod_13,392,0,0,0.0
+Spring Refresh,Store_2,Prod_3,507,0,0,0.0
+Back To School,Store_5,Prod_6,1003,0,0,0.0
+Back To School,Store_5,Prod_5,470,0,0,0.0
+Back To School,Store_5,Prod_4,632,0,0,0.0
+Back To School,Store_5,Prod_3,885,0,0,0.0
+Back To School,Store_5,Prod_20,898,0,0,0.0
+Back To School,Store_5,Prod_2,822,0,0,0.0
+Back To School,Store_5,Prod_19,974,0,0,0.0
+Back To School,Store_5,Prod_18,544,0,0,0.0
+Back To School,Store_5,Prod_17,742,0,0,0.0
+Spring Refresh,Store_1,Prod_13,474,0,0,0.0
+Back To School,Store_5,Prod_15,630,0,0,0.0
+Back To School,Store_5,Prod_14,565,0,0,0.0
+Back To School,Store_5,Prod_13,640,0,0,0.0
+Back To School,Store_5,Prod_12,437,0,0,0.0
+Back To School,Store_5,Prod_11,862,0,0,0.0
+Back To School,Store_5,Prod_10,924,0,0,0.0
+Back To School,Store_5,Prod_1,557,0,0,0.0
+Back To School,Store_4,Prod_9,600,0,0,0.0
+Back To School,Store_4,Prod_8,790,0,0,0.0
+Back To School,Store_5,Prod_16,547,0,0,0.0
+Spring Refresh,Store_1,Prod_12,402,0,0,0.0
+Spring Refresh,Store_1,Prod_11,699,0,0,0.0
+Spring Refresh,Store_1,Prod_10,641,0,0,0.0
+Spring Refresh,Store_1,Prod_1,410,0,0,0.0
+Mega Sale,Store_5,Prod_17,857,0,0,0.0
+Mega Sale,Store_4,Prod_16,370,0,0,0.0
+Mega Sale,Store_4,Prod_14,664,0,0,0.0
+Mega Sale,Store_3,Prod_20,693,0,0,0.0
+Back To School,Store_1,Prod_18,562,0,0,0.0
+Back To School,Store_5,Prod_7,733,0,0,0.0
+Mega Sale,Store_2,Prod_17,674,0,0,0.0
+Mega Sale,Store_2,Prod_11,814,0,0,0.0
+Black Friday,Store_5,Prod_7,884,0,0,0.0
+Black Friday,Store_2,Prod_8,848,0,0,0.0
+Black Friday,Store_2,Prod_4,723,0,0,0.0
+Black Friday,Store_2,Prod_13,675,0,0,0.0
+Black Friday,Store_1,Prod_14,967,0,0,0.0
+Back To School,Store_5,Prod_9,821,0,0,0.0
+Back To School,Store_5,Prod_8,1116,0,0,0.0
+Mega Sale,Store_3,Prod_12,649,0,0,0.0

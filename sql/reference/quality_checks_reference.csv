@@ -1,0 +1,13 @@
+check_name,violations
+required_null_rows,0
+duplicate_keys,0
+conflicting_duplicate_keys,0
+invalid_identity_or_date,0
+invalid_business_rule,0
+weather_store_day_conflicts,0
+campaign_identity_conflicts,0
+campaign_schedule_mismatch,0
+campaign_schedule_overlaps,0
+epidemic_window_mismatch,0
+calendar_missing_records,0
+manifest_grid_mismatch,0

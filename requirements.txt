@@ -1,0 +1,4 @@
+# Exact forecasting environment plus notebook execution dependencies.
+-r forecasting/requirements.txt
+scipy
+jupyter

@@ -4,13 +4,13 @@ A reproducible **synthetic retail** demand forecasting and inventory decision-su
 
 ## Run locally (Windows / PowerShell)
 
-1. Extract this package into your project folder. Keep `forecast_baseline_mysql.zip` (or its extracted CSV) and `sales_data_v2 (1).csv` in a known location. Input files are not duplicated in this package.
+1. Open a terminal in `forecasting/`. The verified CSV inputs are included in the repository under `../data/`.
 2. In the package folder, create a virtual environment if desired and install the requirements:
 
 ```powershell
 python -m pip install -r requirements.txt
-python run_forecasting_v2.py --baseline "C:/path/forecast_baseline_mysql.zip" --raw "C:/path/sales_data_v2 (1).csv" --out outputs
-python verify_and_report.py --baseline "C:/path/forecast_baseline_mysql.zip" --raw "C:/path/sales_data_v2 (1).csv" --out outputs
+python run_forecasting_v2.py --baseline "../data/processed/forecast_baseline_mysql.csv" --raw "../data/raw/sales_data_v2.csv" --out outputs
+python verify_and_report.py --baseline "../data/processed/forecast_baseline_mysql.csv" --raw "../data/raw/sales_data_v2.csv" --out outputs
 ```
 
 The included `outputs/` already contains the results of a successful run on the actual project files. You do not need to rerun the SQL export. Open `forecasting_v2_walkthrough_executed.ipynb` for the saved analysis, or `forecasting_v2_walkthrough.ipynb` to run the walkthrough. It reads the outputs and includes the reproducible commands. The main Python script performs the actual model fitting; the notebook is a results walkthrough, not a second independent training implementation. Only load joblib files from trusted sources.

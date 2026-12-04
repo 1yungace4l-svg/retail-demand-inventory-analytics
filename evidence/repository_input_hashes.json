@@ -1,0 +1,6 @@
+{
+  "raw_csv_sha256": "f51a78fb9945b7d348ce0fd633cc5e504ac6ba5778cf314c3d5c24a6b87cb4e3",
+  "baseline_csv_sha256": "49f80ccbe4f6a4d91d19d77e2654b888636e913371fb43bb1b8a004efb196f22",
+  "original_baseline_zip_sha256": "02e158c058726795c37a16c938ced152321e5126fa51e49fa61bf556451d55f7",
+  "note": "Forecast run metadata hashes the original ZIP container, not the extracted CSV. Both were verified against the original attachments."
+}

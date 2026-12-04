@@ -5,7 +5,7 @@ This is a revised source project based on the uploaded ZIP, which matched the or
 - All 31 single-measure card visuals have been rebuilt as classic `card` visuals with explicit `Values` binding, dark callout color and smaller typography. Their measure definitions are unchanged. Card rendering still needs to be verified in Power BI Desktop.
 - Five report pages re-laid out; explicit title and metadata sizes, no overlapping visual rectangles, scenario/model default behavior explained in slicer headings, native page-tab navigation. Campaign chart now focuses on lost demand; no KPI is removed. The decorative redundant overview textbox was consolidated into the footer.
 - All 9 CSV inputs match the original SHA-256 manifest. All 65 DAX measures and 15 relationships are preserved; no data changes. The new path is `C:\RetailBI_Fixed\data`. `Set_Data_Folder.ps1` also supports any other extraction directory. The refresh banner in the screenshots cannot be diagnosed conclusively without a native refresh error. The included CSV sources are complete.
-- `repair_report.py` records the repair steps; `verify_repair.py` and `repair_validation.json` provide independent offline checks. `build_project.py` is the original builder; if regenerating from source, apply the repair afterward. Native Power BI rendering, refresh, DAX execution and full online schema validation remain pending.
+- `repair_report.py` records the repair steps; `verify_repair.py` and `repair_validation.json` provide independent offline checks. `build_project.py` is the original builder; if regenerating from source, apply the repair afterward. Later native Power BI rendering, DAX acceptance, stress interactions and relationship inspection passed. Fresh-clone refresh and full online schema validation remain outstanding.
 
 # Retail Analytics v2 | Power BI project
 
@@ -82,7 +82,7 @@ An incorrect across-time stock total would be 20,918,822 (do not report this as 
 
 ## Rebuild and refresh limitations
 
-The included CSVs are versioned snapshot inputs (with SHA-256 in validation_reference.json). Rebuild using `python build_project.py --raw "sales_data_v2 (1).csv" --forecast-dir <forecasting_v2/outputs> --out <new folder>` with pandas/numpy. The build intentionally validates against this frozen v2 dataset and origin. To use new dates, models or scenario definitions, revise the manifest, measure assumptions and metadata labels, rerun validation, then refresh. No live MySQL or scheduled refresh is configured; no service access, RLS or gateway has been provisioned. The original generator remains unavailable. Native Desktop rendering and schema validation are outstanding.
+The included CSVs are versioned snapshot inputs (with SHA-256 in validation_reference.json). Rebuild using `python build_project.py --raw "sales_data_v2.csv" --forecast-dir <forecasting_v2/outputs> --out <new folder>` with pandas/numpy. The build intentionally validates against this frozen v2 dataset and origin. To use new dates, models or scenario definitions, revise the manifest, measure assumptions and metadata labels, rerun validation, then refresh. No live MySQL or scheduled refresh is configured; no service access, RLS or gateway has been provisioned. The original generator remains unavailable. Native Desktop rendering and schema validation are outstanding.
 
 ## Format references
 

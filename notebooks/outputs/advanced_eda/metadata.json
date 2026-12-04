@@ -1,0 +1,10 @@
+{
+  "source": "sales_data_v2 (1).csv",
+  "sha256": "f51a78fb9945b7d348ce0fd633cc5e504ac6ba5778cf314c3d5c24a6b87cb4e3",
+  "rows": 82100,
+  "ordinary_rows": 69500,
+  "raw_rows_removed": 0,
+  "weekend_method": "paired complete ordinary weeks; two-sided t test; Holm category family",
+  "campaign_reference": "minimum five normal rows; exact weather then month/day type then season/day type",
+  "contextual_minimum": 20
+}
